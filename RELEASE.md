@@ -2,7 +2,7 @@
 
 22 December 2026 · [Open the audit](README.md) · [Replication instructions](REPRODUCIBILITY.md)
 
-This record covers the [verified audit snapshot](https://github.com/mi-rae-lab/zhou-2016-audit/commit/dbfae56945116d1e9dd762b4b6d1196571221fc0) that preceded the GitHub transfer. The four original commits begin with the [pre-analysis decision record](PROTOCOL.md). The hashes below identify the original local archives. GitHub generates its own archives with different packaging. The subsequent documentation commit adds this record and updates navigation and repository history. All study inputs, code, results and proofs are unchanged.
+This record covers the [verified audit snapshot](https://github.com/mi-rae-lab/zhou-2016-audit/commit/dbfae56945116d1e9dd762b4b6d1196571221fc0) that preceded the GitHub transfer. The four original commits begin with the [pre-analysis decision record](PROTOCOL.md). The hashes below identify the original local archives. GitHub generates its own archives with different packaging. Subsequent documentation commits add this record and the [abstract](ABSTRACT.md) and update navigation and repository history. All study inputs, code, results and proofs are unchanged.
 
 | Object | Identifier |
 |---|---|
