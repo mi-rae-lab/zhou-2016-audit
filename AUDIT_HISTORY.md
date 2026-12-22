@@ -1,6 +1,6 @@
 # Decision history and prior audits
 
-This local audit was prepared on 22 December 2026. The [protocol](PROTOCOL.md) was the first commit, `170a9724542cab8abd8fc20aa8a97171737e1319`. Its SHA-256 is `381a52863b4f6f9ffb4409cf37ab990dfe83b206de18211d27a58f8a61bbc582`. The commissioning brief contained target statistics. The order documents decisions and is not a prospective registration.
+This audit was prepared on 22 December 2026. The [protocol](PROTOCOL.md) was the first commit, `170a9724542cab8abd8fc20aa8a97171737e1319`. Its SHA-256 is `381a52863b4f6f9ffb4409cf37ab990dfe83b206de18211d27a58f8a61bbc582`. The commissioning brief contained target statistics. The order documents decisions and is not a prospective registration.
 
 ## Materials consulted first
 
@@ -25,4 +25,4 @@ Verification uses the same toolchain and mathlib dependency lock as Perkel, with
 4. Data access forced the planned public-source fallback. Additional exploratory analyses include the common baseline restriction, discrete SRT grid, alternative millimetre layouts, region tests, moment inversion, constructed score examples, positional adjustment, cross-method comparison, bootstrap margins and reanalysis of the Lien review. The tolerance choices, sign-flip family, seeds and model grids are audit decisions. A final scope check added a post hoc fractional denominator example. The grid of sevenths and the constant-spacing S1L scenario were suggested by the observed figures. Treat them as diagnostic.
 5. An initial workspace checksum check caught a plot caption being regenerated while the file list was being sealed. After rendering completed, the manifest was rebuilt and a clean copy ran through all checks. No numerical estimates changed in that correction. See the [execution record](REPRODUCIBILITY.md).
 
-No GitHub publication, author correspondence, external review or attempt to identify study participants took place. This review concerns reproducibility and interpretation. It makes no finding of misconduct.
+The audit was completed locally and verified at [the original release](RELEASE.md). The English report, source files and verification record were subsequently placed in a private GitHub repository at the owner's request. No author correspondence, external human review or attempt to identify study participants took place. This review concerns reproducibility and interpretation. It makes no finding of misconduct.

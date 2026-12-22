@@ -1,6 +1,6 @@
 # Do high-threshold electrodes identify useful sites to turn off?
 
-Independent post-publication scientific audit of Ning Zhou (2016), [*Monopolar Detection Thresholds Predict Spatial Selectivity of Neural Excitation in Cochlear Implants: Implications for Speech Recognition*](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165476), PLOS ONE 11(10), e0165476. Local release, 22 December 2026.
+Independent post-publication scientific audit of Ning Zhou (2016), [*Monopolar Detection Thresholds Predict Spatial Selectivity of Neural Excitation in Cochlear Implants: Implications for Speech Recognition*](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165476), PLOS ONE 11(10), e0165476. 22 December 2026.
 
 **The acute improvement over clinical programming is the most convincing result.** Across 12 ears, Figure 6 yields gains of **4.01 dB** in noise and **11.16 percentage points** in quiet. The paper gives 4.01 and 11.14. The advantage survives giving each of nine people equal weight. The evidence for a specific selection rule is promising, with weaker support for its generality. The study cannot determine how many independent neural channels were available.
 
@@ -33,7 +33,7 @@ A lower speech reception threshold is better. Gains are oriented toward the firs
 | [Original decision record](PROTOCOL.md) · [Sequence and six comparator repositories](AUDIT_HISTORY.md) | [Independent reading A](data/readers/A.md) · [Independent reading B](data/readers/B.md) · [All six figures](FIGURE_AUDIT.md) |
 | [Masking and normalization](MASKING.md) · [Distance sensitivity](SPACING.md) | [GLMs](results/glm.csv) · [Correlations](results/pearson.csv) · [Holdouts](results/loo.csv) · [Selection algorithm](analysis/maps.py) · [Map checks](results/maps.csv) |
 | [Speech contrasts](results/speech_summary.csv) · [Printed statistics](results/tails.csv) | [Statistical notes](STATISTICAL_NOTES.md) · [Analytic arguments](ANALYTIC_PROOFS.md) · [Formal proof status](PROOF_STATUS.md) |
-| [Reproduction instructions](REPRODUCIBILITY.md) · [Recorded run](verification/clean-full.txt) | [Python pipeline](analysis/run.sh) · [Base R checks](analysis/check.R) · [Lean replay](formal/replay.py) · [File hashes](SHA256SUMS) |
+| [Reproduction instructions](REPRODUCIBILITY.md) · [Release verification](RELEASE.md) · [Recorded run](verification/clean-full.txt) | [Python pipeline](analysis/run.sh) · [Base R checks](analysis/check.R) · [Lean replay](formal/replay.py) · [File hashes](SHA256SUMS) |
 
 With [pinned Python packages](requirements.txt) and base R on PATH, run the following at the repository root.
 

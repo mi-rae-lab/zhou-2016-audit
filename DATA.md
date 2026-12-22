@@ -20,7 +20,7 @@ To upgrade the evidence, preserve the supplied file and digest, compare every ob
 
 The [article PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0165476&type=printable) has SHA-256 `a481e581dde57da5d721dbd9b2de7af99154f983357fa025b4a09c023645fbad`. The [publisher XML](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0165476&type=manuscript) has SHA-256 `93231613990a40dcbcb4816e3b6ff1ee3a6dd88cc9bb8a4194359091f9ffe700`. The six original JPEGs extracted without rescaling and the XML are © Ning Zhou 2016, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The plots in figures/ and readings in results/ are new interpretations. [Check source JPEGs](verification/check_sources.py) against a matching PDF. Lien supplement SHA-256 is `10140aadaaa25b307f3ec4ad3fa1482f3de7d2c95c952af6c679be9f30bb0900`. Attribution and links to the supplement and notebook are in [FOLLOWUP](FOLLOWUP.md).
 
-Only study codes already in the publications are used. Do not attempt reidentification. This is a local AI audit, without author access or external human review. It has no clinical programming purpose.
+Only study codes already in the publications are used. Do not attempt reidentification. This is an AI-led audit, without author access or external human review. It has no clinical programming purpose.
 
 ## Units and linkages
 
