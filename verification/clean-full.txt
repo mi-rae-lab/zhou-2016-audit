@@ -1,0 +1,27 @@
+File inventory, local links and package versions match.
+Archived Lean evidence: 68 theorems, 2 builds and 6 replays each
+F(1,12) 32 [0.0001061220135667724128 +/- 2.42e-24]
+F(1,12) 5/2 [0.1398311000527183806 +/- 4.97e-20]
+Recorded 179 base R checks.
+Source checks and numerical controls passed.
+Python and R agree on 179 keys. Largest absolute error 4.72e-10.
+54 results files identical byte for byte.
+3 figures files identical byte for byte.
+Source checks and numerical controls passed.
+Python and R agree on 179 keys. Largest absolute error 4.72e-10.
+Four changed records rejected. Restored controls passed.
+B Design OK
+A Design OK
+A Five OK
+B Five OK
+A Laws OK
+B Laws OK
+A FiveBounds OK
+B FiveBounds OK
+A Audit OK
+B Audit OK
+A six export replays passed
+B six export replays passed
+Archived Lean evidence: 68 theorems, 2 builds and 6 replays each
+File inventory, local links and package versions match.
+All requested checks passed.
