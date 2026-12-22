@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1d3 20150301//EN" "http://jats.nlm.nih.gov/publishing/1.1d3/JATS-journalpublishing1.dtd">
+<article article-type="research-article" dtd-version="1.1d3" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<front>
+<journal-meta>
+<journal-id journal-id-type="nlm-ta">PLoS ONE</journal-id>
+<journal-id journal-id-type="publisher-id">plos</journal-id>
+<journal-id journal-id-type="pmc">plosone</journal-id>
+<journal-title-group>
+<journal-title>PLOS ONE</journal-title>
+</journal-title-group>
+<issn pub-type="epub">1932-6203</issn>
+<publisher>
+<publisher-name>Public Library of Science</publisher-name>
+<publisher-loc>San Francisco, CA USA</publisher-loc>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1371/journal.pone.0165476</article-id>
+<article-id pub-id-type="publisher-id">PONE-D-16-14334</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Research Article</subject>
+</subj-group>
+<subj-group subj-group-type="Discipline-v3"><subject>Medicine and health sciences</subject><subj-group><subject>Surgical and invasive medical procedures</subject><subj-group><subject>Functional electrical stimulation</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Cell biology</subject><subj-group><subject>Cellular types</subject><subj-group><subject>Animal cells</subject><subj-group><subject>Neurons</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Neuroscience</subject><subj-group><subject>Cellular neuroscience</subject><subj-group><subject>Neurons</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Anatomy</subject><subj-group><subject>Head</subject><subj-group><subject>Ears</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Medicine and health sciences</subject><subj-group><subject>Anatomy</subject><subj-group><subject>Head</subject><subj-group><subject>Ears</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Psychology</subject><subj-group><subject>Psychophysics</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Social sciences</subject><subj-group><subject>Psychology</subject><subj-group><subject>Psychophysics</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Neuroscience</subject><subj-group><subject>Sensory perception</subject><subj-group><subject>Psychophysics</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Psychology</subject><subj-group><subject>Sensory perception</subject><subj-group><subject>Psychophysics</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Social sciences</subject><subj-group><subject>Psychology</subject><subj-group><subject>Sensory perception</subject><subj-group><subject>Psychophysics</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Physical sciences</subject><subj-group><subject>Physics</subject><subj-group><subject>Acoustics</subject><subj-group><subject>Quiet</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Cell biology</subject><subj-group><subject>Cellular types</subject><subj-group><subject>Animal cells</subject><subj-group><subject>Neurons</subject><subj-group><subject>Nerve fibers</subject></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Neuroscience</subject><subj-group><subject>Cellular neuroscience</subject><subj-group><subject>Neurons</subject><subj-group><subject>Nerve fibers</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Electrophysiology</subject><subj-group><subject>Membrane potential</subject><subj-group><subject>Action potentials</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Medicine and health sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Electrophysiology</subject><subj-group><subject>Membrane potential</subject><subj-group><subject>Action potentials</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Electrophysiology</subject><subj-group><subject>Neurophysiology</subject><subj-group><subject>Action potentials</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Medicine and health sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Electrophysiology</subject><subj-group><subject>Neurophysiology</subject><subj-group><subject>Action potentials</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Neuroscience</subject><subj-group><subject>Neurophysiology</subject><subj-group><subject>Action potentials</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Biology and life sciences</subject><subj-group><subject>Biotechnology</subject><subj-group><subject>Medical devices and equipment</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3"><subject>Medicine and health sciences</subject><subj-group><subject>Medical devices and equipment</subject></subj-group></subj-group></article-categories>
+<title-group>
+<article-title>Monopolar Detection Thresholds Predict Spatial Selectivity of Neural Excitation in Cochlear Implants: Implications for Speech Recognition</article-title>
+<alt-title alt-title-type="running-head">Monopolar Thresholds Predict Spatial Selectivity of Neural Excitation</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author" corresp="yes" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">http://orcid.org/0000-0002-9521-679X</contrib-id>
+<name name-style="western">
+<surname>Zhou</surname>
+<given-names>Ning</given-names>
+</name>
+<xref ref-type="corresp" rid="cor001">*</xref>
+<xref ref-type="aff" rid="aff001"/>
+</contrib>
+</contrib-group>
+<aff id="aff001"><addr-line>Department of Communication Sciences and Disorders, East Carolina University, Greenville, NC, United States of America</addr-line></aff>
+<contrib-group>
+<contrib contrib-type="editor" xlink:type="simple">
+<name name-style="western">
+<surname>Zeng</surname>
+<given-names>Fan-Gang</given-names>
+</name>
+<role>Editor</role>
+<xref ref-type="aff" rid="edit1"/>
+</contrib>
+</contrib-group>
+<aff id="edit1"><addr-line>University of California Irvine, UNITED STATES</addr-line></aff>
+<author-notes>
+<fn fn-type="conflict" id="coi001">
+<p>The authors have declared that no competing interests exist.</p>
+</fn>
+<fn fn-type="con">
+<p><list list-type="simple">
+<list-item><p><bold>Conceptualization:</bold> NZ.</p></list-item>
+<list-item><p><bold>Data curation:</bold> NZ.</p></list-item>
+<list-item><p><bold>Formal analysis:</bold> NZ.</p></list-item>
+<list-item><p><bold>Funding acquisition:</bold> NZ.</p></list-item>
+<list-item><p><bold>Investigation:</bold> NZ.</p></list-item>
+<list-item><p><bold>Methodology:</bold> NZ.</p></list-item>
+<list-item><p><bold>Project administration:</bold> NZ.</p></list-item>
+<list-item><p><bold>Resources:</bold> NZ.</p></list-item>
+<list-item><p><bold>Software:</bold> NZ.</p></list-item>
+<list-item><p><bold>Supervision:</bold> NZ.</p></list-item>
+<list-item><p><bold>Validation:</bold> NZ.</p></list-item>
+<list-item><p><bold>Visualization:</bold> NZ.</p></list-item>
+<list-item><p><bold>Writing – original draft:</bold> NZ.</p></list-item>
+<list-item><p><bold>Writing – review &amp; editing:</bold> NZ.</p></list-item></list></p>
+</fn>
+<corresp id="cor001">* E-mail: <email xlink:type="simple">zhoun@ecu.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub">
+<day>31</day>
+<month>10</month>
+<year>2016</year>
+</pub-date>
+<pub-date pub-type="collection">
+<year>2016</year>
+</pub-date>
+<volume>11</volume>
+<issue>10</issue>
+<elocation-id>e0165476</elocation-id>
+<history>
+<date date-type="received">
+<day>8</day>
+<month>4</month>
+<year>2016</year>
+</date>
+<date date-type="accepted">
+<day>12</day>
+<month>10</month>
+<year>2016</year>
+</date>
+</history>
+<permissions>
+<copyright-year>2016</copyright-year>
+<copyright-holder>Ning Zhou</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<self-uri content-type="pdf" xlink:href="info:doi/10.1371/journal.pone.0165476"/>
+<abstract>
+<p>The objectives of the study were to (1) investigate the potential of using monopolar psychophysical detection thresholds for estimating spatial selectivity of neural excitation with cochlear implants and to (2) examine the effect of site removal on speech recognition based on the threshold measure. Detection thresholds were measured in Cochlear Nucleus<sup>®</sup> device users using monopolar stimulation for pulse trains that were of (a) low rate and long duration, (b) high rate and short duration, and (c) high rate and long duration. Spatial selectivity of neural excitation was estimated by a forward-masking paradigm, where the probe threshold elevation in the presence of a forward masker was measured as a function of masker-probe separation. The strength of the correlation between the monopolar thresholds and the slopes of the masking patterns systematically reduced as neural response of the threshold stimulus involved interpulse interactions (refractoriness and sub-threshold adaptation), and spike-rate adaptation. Detection threshold for the low-rate stimulus most strongly correlated with the spread of forward masking patterns and the correlation reduced for long and high rate pulse trains. The low-rate thresholds were then measured for all electrodes across the array for each subject. Subsequently, speech recognition was tested with experimental maps that deactivated five stimulation sites with the highest thresholds and five randomly chosen ones. Performance with deactivating the high-threshold sites was better than performance with the subjects’ clinical map used every day with all electrodes active, in both quiet and background noise. Performance with random deactivation was on average poorer than that with the clinical map but the difference was not significant. These results suggested that the monopolar low-rate thresholds are related to the spatial neural excitation patterns in cochlear implant users and can be used to select sites for more optimal speech recognition performance.</p>
+</abstract>
+<funding-group>
+<award-group id="award001">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="funder-id">http://dx.doi.org/10.13039/100000055</institution-id>
+<institution>National Institute on Deafness and Other Communication Disorders</institution>
+</institution-wrap>
+</funding-source>
+<award-id>DC014771-01A1</award-id>
+<principal-award-recipient>
+<contrib-id authenticated="true" contrib-id-type="orcid">http://orcid.org/0000-0002-9521-679X</contrib-id>
+<name name-style="western">
+<surname>Zhou</surname>
+<given-names>Ning</given-names>
+</name>
+</principal-award-recipient>
+</award-group>
+<funding-statement>This work was supported by the Emerging Research Grant from Hearing Health Foundation and NIH NIDCD Grant R03 DC014771-01A1 (<ext-link ext-link-type="uri" xlink:href="http://hearinghealthfoundation.org/" xlink:type="simple">http://hearinghealthfoundation.org/</ext-link>; <ext-link ext-link-type="uri" xlink:href="https://www.nidcd.nih.gov/" xlink:type="simple">https://www.nidcd.nih.gov/</ext-link>). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</funding-statement>
+</funding-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="4"/>
+<page-count count="18"/>
+</counts>
+<custom-meta-group>
+<custom-meta id="data-availability">
+<meta-name>Data Availability</meta-name>
+<meta-value>All raw data files are available from the Dryad database (doi:<ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.5061/dryad.v466m" xlink:type="simple">10.5061/dryad.v466m</ext-link>).</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="sec001" sec-type="intro">
+<title>Introduction</title>
+<p>One of the major factors that limit the processing of the electrical pulsatile stimulation with modern multichannel cochlear implants (CI) is channel interaction. Each electrode is assigned with a specific band of frequency information and should ideally stimulate an independent group of auditory fibers, maintaining the tonotopic organization of frequency coding. In reality, the electrodes often excite broader areas in the cochlea than desired, resulting in spatial overlapping in the neural excitation between channels. This explains why speech recognition saturates in quiet when the number of activated electrodes increases beyond eight [<xref ref-type="bibr" rid="pone.0165476.ref001">1</xref>], and why CI users do not demonstrate better performance in fluctuating noises than in steady state noise as normal-hearing listeners do [<xref ref-type="bibr" rid="pone.0165476.ref002">2</xref>]. Channel interactions are attributed to several factors related to pathology or position of the inserted electrode array. Electrodes located in cochlear regions with significant loss of spiral ganglion cells must stimulate a broad tonotopic region to recruit sufficient excitable neurons. Regions with high tissue impedance or abnormal anatomy might similarly require high current for stimulation resulting in spread of excitation. Broad current spread might also be produced by electrodes that are located far from the target nerve fibers. Because the variation patterns in pathology and electrode position are considerably different across the implanted ears [<xref ref-type="bibr" rid="pone.0165476.ref003">3</xref>–<xref ref-type="bibr" rid="pone.0165476.ref004">4</xref>], the neural spatial excitation pattern is also expected to be ear specific and site specific within ears.</p>
+<p>It is important to develop clinically applicable methods that allow a time efficient estimation of the spatial neural excitation pattern along the array, because speech recognition might be improved if stimulation strategy can be customized to avoid regions that produce excessive spread of neural excitation. The goal of the current study was to investigate the potential of using a rather simplistic psychophysical method to measure spatial selectivity of neural excitation: the detection thresholds. In CI stimulation, the electrodes can be configured in several ways. In monopolar stimulation, the current is returned to one or two remote ground electrodes. In other stimulation modes (e.g., bipolar, tripolar, or partial tripolar), all or partial current is returned to one or more of the intracochlear electrodes on the electrode array, creating a more narrow current field compared to monopolar stimulation. In clinical mapping, detection thresholds are commonly measured in monopolar stimulation, where current is returned to ground electrodes outside the cochlea. It is also the only electrode configuration that is available in all implant device types.</p>
+<p>We hypothesized that monopolar threshold can be used to estimate spatial selectivity of neural excitation, provided that neural response to the stimulus is minimally constrained by temporal inhibitive factors. In pulsatile stimulation, excitability of the single auditory fibers reduces as the rate or duration of the stimulus increases. When the stimulus is of relatively high-rate (1000 pps &gt; rate &gt;100 pps), after responding to a supra-threshold pulse in the pulse train, the probability of a neuron generating another action potential to the successive pulse depends on the neuron’s absolute and relative refractory period. The absolute refractory period measured in single neurons of cats is approximately 0.33 ms [<xref ref-type="bibr" rid="pone.0165476.ref005">5</xref>]. The relative refractory period can vary considerably across neurons and extends to a few milliseconds [<xref ref-type="bibr" rid="pone.0165476.ref005">5</xref>–<xref ref-type="bibr" rid="pone.0165476.ref006">6</xref>]. When the neurons are in a refractory status, they are said to have adapted to its prior activity. The neurons, however, can also adapt even though there is a lack of activity. If a pulse in the pulse train was below neural threshold and did not elicit an action potential, and if the cell membrane potential had returned back to rest by the time the following pulse occurred, the sub-threshold pulse would suppress the neuron’s excitability to the second pulse even though its amplitude was above neural threshold [<xref ref-type="bibr" rid="pone.0165476.ref007">7</xref>]. The sub-threshold pulse is said to desensitize the neuron, a mechanism known as sub-threshold adaptation that has been observed in human subjects with CIs [<xref ref-type="bibr" rid="pone.0165476.ref008">8</xref>]. It is important to distinguish this effect from the facilitative effect of accumulative partial depolarization, where the sub-threshold pulse partially depolarizes neural membrane and facilitates its response to the subsequent pulse. The charge on the cell membrane would only accumulate and facilitate detection if the pulses were less than 400 μs apart [<xref ref-type="bibr" rid="pone.0165476.ref006">6</xref>, <xref ref-type="bibr" rid="pone.0165476.ref009">9</xref>–<xref ref-type="bibr" rid="pone.0165476.ref010">10</xref>]. Another factor that might reduce neural excitability is spike-rate adaptation, where neural activity reduces over the course of stimulus duration [<xref ref-type="bibr" rid="pone.0165476.ref011">11</xref>–<xref ref-type="bibr" rid="pone.0165476.ref012">12</xref>]. Spike-rate adaptation is designed to reduce redundancy in neural representation of repetitive stimulation. Because the auditory nerve fibers can vary considerably in their recovery constant of refractoriness and the various forms of adaptation especially with pathology (e.g., [<xref ref-type="bibr" rid="pone.0165476.ref007">7</xref>, <xref ref-type="bibr" rid="pone.0165476.ref013">13</xref>]), it can be a source that produces variation in thresholds for high-rate and/or long-duration stimuli that is not necessarily related to the spatial patterns of neural excitation. More importantly, consider a scenario where two stimulation sites contrast greatly in the extent of current spread. Threshold at the stimulation site with greater current spread, due to for example distant stimulation, would be higher than that with a narrower stimulation pattern [<xref ref-type="bibr" rid="pone.0165476.ref004">4</xref>, <xref ref-type="bibr" rid="pone.0165476.ref014">14</xref>]. We predict however that this threshold difference would diminish or disappear if stimulus used for measuring the threshold is increased in stimulation rate. The reasoning is that detection threshold reduces with a significantly steeper slope with increasing stimulus rate in a broader stimulation pattern [<xref ref-type="bibr" rid="pone.0165476.ref015">15</xref>]. As stimulation rate increases, neurons at the more periphery locations of a broad current field might be activated when the excitability of the neurons in the center of the current field is reduced, whereas in a narrow current field, the number of neurons that are available to be further recruited as rate increases might be relatively small [<xref ref-type="bibr" rid="pone.0165476.ref015">15</xref>]. Therefore, a broad stimulation pattern might in fact facilitate detection. Given these considerations, it was hypothesized that the differences in the neural spatial excitation patterns would be best captured by threshold for detecting pulse trains of low-rates and that the thresholds would be systematically less predictive of spatial selectivity as detection involves more temporal factors.</p>
+<p>The second aim of the study was to use monopolar detection thresholds to estimate the spatial neural excitation patterns along the electrode array and examine if speech recognition would improve if the stimulation sites estimated with broad stimulation patterns were deactivated. As discussed earlier, channel interaction is thought to be one of the greatest obstacles for speech understanding with CIs, particularly in noise. We hypothesized that deactivating stimulation sites with broad spread of neural excitation would improve speech recognition, based on the assumption that speech information is coded better with a small number of independent channels than with a large number of channels that interact.</p>
+<p>The results of the study indicate that both hypotheses were true that when neural responses to the stimulus were not limited by the temporal inhibitive factors, monopolar detection thresholds predicted the spatial pattern of neural excitation and that site selection based on the threshold measure significantly improved speech recognition.</p>
+</sec>
+<sec id="sec002" sec-type="materials|methods">
+<title>Materials and Methods</title>
+<sec id="sec003">
+<title>Subjects and hardware</title>
+<p>Ten postlingually deafened adult subjects with the Cochlear Nucleus<sup>®</sup> devices participated in the study. Some of the subjects were sequentially bilaterally implanted (see subject demographic information in <xref ref-type="table" rid="pone.0165476.t001">Table 1</xref>). Eleven ears were tested in Experiment 1, where the relationship between spatial selectivity and monopolar thresholds were examined. S8R had zero speech recognition in noise and in quiet and therefore did not continue with the speech recognition testing in Experiment 2. Two additional ears were recruited for Experiment 2, resulting a total <italic>N</italic> of 12. All subjects provided written informed consent before participating in the study. This study was approved by the East Carolina University institutional review board.</p>
+<table-wrap id="pone.0165476.t001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.t001</object-id>
+<label>Table 1</label> <caption><title>Subject demographic.</title></caption>
+<alternatives>
+<graphic id="pone.0165476.t001g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.t001" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center">Subject number</th>
+<th align="center">Gender</th>
+<th align="center">Age (yrs)</th>
+<th align="center">Duration of implant use (yrs)</th>
+<th align="center">Duration of deafness (yrs)</th>
+<th align="center">Device type</th>
+<th align="center">Participated experiment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">S1L</td>
+<td align="center">M</td>
+<td align="center">75.3</td>
+<td align="center">12.2</td>
+<td align="center">0.1</td>
+<td align="left">CI24R(CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S1R</td>
+<td align="center">M</td>
+<td align="center">75.3</td>
+<td align="center">6.2</td>
+<td align="center">6.0</td>
+<td align="left">CI24RE (CA)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S2L</td>
+<td align="center">F</td>
+<td align="center">48.4</td>
+<td align="center">2.0</td>
+<td align="center">41.5</td>
+<td align="left">CI24RE (CA)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S2R</td>
+<td align="center">F</td>
+<td align="center">48.4</td>
+<td align="center">1.9</td>
+<td align="center">41.5</td>
+<td align="left">CI24RE (CA)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S4L</td>
+<td align="center">F</td>
+<td align="center">54.8</td>
+<td align="center">2.4</td>
+<td align="center">0.4</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 2</td>
+</tr>
+<tr>
+<td align="center">S5L</td>
+<td align="center">F</td>
+<td align="center">79.8</td>
+<td align="center">4.3</td>
+<td align="center">3.5</td>
+<td align="left">CI512</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S6R</td>
+<td align="center">F</td>
+<td align="center">82.3</td>
+<td align="center">2.1</td>
+<td align="center">65.2</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S7R</td>
+<td align="center">F</td>
+<td align="center">68.5</td>
+<td align="center">3.2</td>
+<td align="center">27.9</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S8R</td>
+<td align="center">M</td>
+<td align="center">78.9</td>
+<td align="center">3.2</td>
+<td align="center">26.0</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1</td>
+</tr>
+<tr>
+<td align="center">S9L</td>
+<td align="center">M</td>
+<td align="center">70.2</td>
+<td align="center">4.2</td>
+<td align="center">1.0</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S10L</td>
+<td align="center">F</td>
+<td align="center">64.2</td>
+<td align="center">13.2</td>
+<td align="center">0.8</td>
+<td align="left">CI24R (CS)</td>
+<td align="left">Exp 2</td>
+</tr>
+<tr>
+<td align="center">S10R</td>
+<td align="center">F</td>
+<td align="center">64.2</td>
+<td align="center">1.5</td>
+<td align="center">12.4</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+<tr>
+<td align="center">S12L</td>
+<td align="center">M</td>
+<td align="center">81.2</td>
+<td align="center">2.3</td>
+<td align="center">3.0</td>
+<td align="left">CI24RE (CS)</td>
+<td align="left">Exp 1 &amp; 2</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+</table-wrap>
+<p>All testing used a monopolar stimulation (MP 1+2) mode and biphasic pulse trains with a phase duration of 25 μs and an interphase interval of 8 μs. For psychophysical testing, a Nucleus® Freedom processor (Cochlear Corporation, Englewood, CO) was used. The experiments were controlled by MATLAB programs interfacing with the NIC II research software. For speech testing, a laboratory owned processor that was the same as what the subject wore everyday was used. Speech testing material was delivered by a loudspeaker 1 meter from the subject at 0 degree azimuth in a double-walled sound booth.</p>
+</sec>
+<sec id="sec004">
+<title>Experiment 1</title>
+<p>For each ear, two to three electrodes were tested for spatial selectivity and detection thresholds for biphasic pulse trains of three categories: (a) low rate and long duration, (b) high rate and short duration, and (c) high rate and long duration. The selection of the electrodes was arbitrary. The parameter details of the stimuli are given in <xref ref-type="table" rid="pone.0165476.t002">Table 2</xref>. There were two stimuli under each category. Note that 40-pps and the 15.625-ms stimuli had the same number of pulses, so did the 80-pps and 31.25-ms stimuli. The 500-ms and 900-pps stimulus was chosen because it is commonly used clinically for measuring threshold level. Detection thresholds for the 6 stimuli were first estimated using the method of adjustment (MOA), where the subjects were instructed to increase the level of the stimulus sufficiently high so that the stimulus was confidently perceived and then bracket the level until the stimulus was just detectable. Current adjustments were made in 25, 5, or 1 CLU (clinical level unit). The MOA thresholds helped to set the starting point of the following adaptive procedures. The 3-interval forced choice paradigm (3IFC) started at 20 CLU above the MOA thresholds, and the level of the signal interval adapted following a 2-down 1-up criterion. The adapting step size was 10 CLU for the first reversal, 5 CLU for the second, 2 CLU for the third, and 1 CLU for the rest of the seven reversals. The levels at the last six reversals were averaged and the mean was taken as the threshold.</p>
+<table-wrap id="pone.0165476.t002" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.t002</object-id>
+<label>Table 2</label> <caption><title>Stimuli parameters.</title></caption>
+<alternatives>
+<graphic id="pone.0165476.t002g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.t002" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center">Stimuli category</th>
+<th align="center">Stimulation rate (pps)</th>
+<th align="center">Duration (ms)</th>
+<th align="center">Number of pulses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="2">Low rate</td>
+<td align="center">40</td>
+<td align="center">250</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="center">80</td>
+<td align="center">250</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Short and high rate</td>
+<td align="center">640</td>
+<td align="center">15.625</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="center">640</td>
+<td align="center">31.25</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Long and high rate</td>
+<td align="center">640</td>
+<td align="center">250</td>
+<td align="center">160</td>
+</tr>
+<tr>
+<td align="center">900</td>
+<td align="center">500</td>
+<td align="center">450</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+</table-wrap>
+<p>A forward-masking paradigm was used to measure spatial selectivity of neural excitation. It is a commonly used method for measuring neural interactions between channels, where a masker signal is presented forward in time followed by a short gap and then the probe signal [<xref ref-type="bibr" rid="pone.0165476.ref016">16</xref>–<xref ref-type="bibr" rid="pone.0165476.ref023">23</xref>]. If the masker and probe excited an overlapping populations of neurons, the neurons that had been activated by the forward masker would be less responsive to the probe causing the probe threshold to elevate. The amount of probe threshold elevation, quantified as forward masking, was measured as a function of the spatial separation between the masker and probe. If probe threshold were elevated by a masker spatially separated from the probe (i.e., off-site masker), it would indicate neural interaction between the probe and masker sites. The masker and probe stimuli used a high rate of 900 pps to ensure that, if there is any interaction between the masker and probe site, the interaction will cause the probe threshold to elevate. The forward masker was 300 ms long, followed by a 10-ms gap, and a 20-ms probe. The location of the probe was fixed while seven maskers were positioned around the probe such that three were apical to the probe, one on the same location as the probe, and three were basal to the probe (if spatially allowed). The threshold level of the probe and masker signals was first estimated using MOA. To determine the maximum comfortable level of the probe and maskers, the subject was instructed to find the level that corresponded to a 9 on a loudness scale of 1 to 10. The level of the maskers was initially set at 50% of the respective DR. The on-site maskers (the maskers that were on the same site as the probes) were loudness balanced to each other. The off-site maskers were then loudness balanced to the corresponding on-site masker. Finally, the seven maskers for a given probe location were swept in both directions before fine adjustments were made. Because the masker levels were loudness balanced, it was possible that a masker site in poorer condition would require a higher current level to achieve the designated loudness, thus producing greater excitation at the probe site compared to a masker with a lower absolute current level. The possible unequal excitation produced by the loudness-balanced maskers would produce some noise in the masking patterns. A similar caveat exists for using a forward-masked psychophysical tuning curve, where it is not possible to equate excitation produced by the probes at different tonotopic locations or across ears [<xref ref-type="bibr" rid="pone.0165476.ref022">22</xref>].</p>
+<p>Detection threshold of the probe was first measured without masker and then with a spatially-varying masker using 3IFC. One of the intervals chosen at random contained the masker-probe signal while the other two intervals contained the masker only. The level of the probe started at 50% DR and adapted using a 2-down 1-up criterion. The amount of threshold elevation in dB was quantified as forward masking, which was calculated for each masker-probe separation condition. Each data point on the forward-masking function was then divided by peak masking (forward masking at 0 masker-probe separation) to remove the across-probe differences in masking decay at 10 ms [<xref ref-type="bibr" rid="pone.0165476.ref022">22</xref>]. The rate at which the normalized forward masking decays with the increasing probe-masker separation (slope) reveals the extent to which neural excitation produced by the probe overlaps with that produced by the masker (s). The forward masking slopes were calculated for both the apical and basal sides of the function by fitting a linear line to the amount of forward masking against the exact mm masker-probe spacing for each masker-probe separation condition (electrode spacing is not uniform for CI24RE and CI512). If forward masking decayed with increasing masker-probe separation in mm, the slope would be negative. It should be noted that a linear fit to the arbitrarily chosen masker-probe separations may not best describe the shape of all functions.</p>
+</sec>
+<sec id="sec005">
+<title>Experiment 2</title>
+<p>Based on the results of Experiment 1, the strongest threshold-predictor for spatial selectivity was identified (i.e., 80-pps thresholds). For each tested, the threshold was then measured for the entire electrode array using MOA. The electrodes were rank ordered based on their thresholds. The electrode with the highest threshold was chosen without replacement from the array. If the electrode was immediately adjacent to any of the previously chosen ones, the electrode with the next highest threshold was considered until a total of five electrodes with high thresholds were identified. These electrodes were turned off in experimental map 1. Frequencies were automatically reallocated following deactivation. The deactivation gave rise to an experimental map that was otherwise identical to the subjects’ everyday-use clinical map in terms of levels, volume, sensitivity, stimulation rate, mode, speech processing strategy, and smart sound settings. When there were electrodes that had already been deactivated in the clinical map due to impedance issues or perception discomfort, those electrodes remained deactivated in the experimental map. In addition, a control condition (experimental map 2) was created, where 5 randomly chosen electrodes that were also not immediately adjacent to each other were deactivated. Note that some of the randomly chosen electrodes overlapped with those selected for experimental map 1. Six ears were tested for experimental map 2. The subjects were asked to switch back and forth between the clinical and the experimental maps that were loaded on the processor to determine whether a volume adjustment was needed for either one. No subject required a volume increase for the experimental maps or the clinical map.</p>
+<p>The maps were evaluated in random order for speech recognition in quiet and in noise. The order was kept blind to the subject but not to the experimenter. A speech reception threshold (SRT) for CUNY sentences [<xref ref-type="bibr" rid="pone.0165476.ref024">24</xref>] was measured twice for each map. The sentences were meaningful utterances that differed in length. The noise was a white noise amplitude modulated at 4 Hz with a 100% modulation depth. The level of the noise was kept at 55 dB (A) SPL with a raised cosine ramp applied to the onset and offset. The noise was presented alone for 1.5 sec before the target sentence, during the target, and for 0.5 sec alone after the target. The subjects were instructed to repeat the target sentence to the experimenter. The level of the target sentence started at 20 dB above the noise and adapted in step size of 2 dB based on the subject’s response. Following a one-down one-up criterion, the SRT corresponded to the 50% correct point on the psychometric function. Because the sentence level was adapted, at low signal to noise ratios (SNRs), it is possible that the threshold was underestimated. Four lists of CUNY sentences were used for measuring one SRT. There had not been a case where the number of sentences in the four lists was not sufficient for obtaining 12 reversals. The SNRs at the last 6 reversals was averaged and taken as the SRT. Speech recognition in quiet was evaluated using the TIMITs sentences [<xref ref-type="bibr" rid="pone.0165476.ref025">25</xref>]. The TIMIT corpus contains recordings of 630 speakers of eight major dialects of phonetically rich American English. The sentences provide very limited contextual information. The root mean square values of all sentences were equalized and presented at a level of 65 dB (A) SPL. For each condition, two different sentence lists each containing 20 sentences were used. The number of words that the subject repeated correctly was used to calculate the percent correct score for a given condition.</p>
+</sec>
+</sec>
+<sec id="sec006" sec-type="results">
+<title>Results</title>
+<sec id="sec007">
+<title>Experiment 1</title>
+<p>The monopolar detection thresholds of the low rate and long duration (LR), high rate and short duration (SD), and high rate and long duration (HR) stimuli are shown in <xref ref-type="fig" rid="pone.0165476.g001">Fig 1</xref>. The thresholds were compared to the traditional measure of spatial selectivity of neural excitation, i.e., slope of the forward-masking functions. The raw forward masking functions are shown in <xref ref-type="fig" rid="pone.0165476.g002">Fig 2</xref>. In <xref ref-type="fig" rid="pone.0165476.g003">Fig 3</xref>, the amount of forward masking for each probe-masker separation condition was normalized to that at the 0 probe-masker separation. Shift of peak masking, that is, the maximum amount of masking occurring at probe-masker separation other than 0 mm, was often observed. The peak shifting was more often seen for masking functions that were shallow than those that were steep. The normalized forward masking did not always decay linearly with the probe-masker separation, although for simplicity of data analysis, spatial selectivity was quantified by fitting linear slopes to the function. The slopes fit to the basal side of the masking function did not significantly differ from those fit to the apical side (p &gt; 0.05), as revealed by an unequal-sample-size <italic>t</italic> test not assuming equal variances. For probe sites that were masked for both the apical and basal directions, the basal and apical slopes were averaged and the average was used as the measure of spatial selectivity for neural excitation.</p>
+<fig id="pone.0165476.g001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g001</object-id>
+<label>Fig 1</label>
+<caption>
+<title>Thresholds for various stimulus types.</title>
+<p>Data collected from different ears are shown in separate panels. In each panel, thresholds are shown from left to right for the LR1 (40pps/250ms), LR2 (80pps/250ms), SD1 (640pps/15.625ms), SD2 (640pps/31.25ms), HR1 (640pps/250ms), and HR2 (900pps/500ms) stimulus type. Symbols indicate stimulation sites.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g001" xlink:type="simple"/>
+</fig>
+<fig id="pone.0165476.g002" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g002</object-id>
+<label>Fig 2</label>
+<caption>
+<title>Raw forward masking as a function of probe-masker separation.</title>
+<p>Data collected from different ears are shown in separate panels. Symbols indicate stimulation sites. Probe-masker separations (in number of electrodes) left to 0 indicate masker locations basal to the probe. Missing data indicate that the probe site is close to either the basal or apical end of the electrode array. The y axis shows the amount of forward masking (threshold elevation) in dB.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g002" xlink:type="simple"/>
+</fig>
+<fig id="pone.0165476.g003" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g003</object-id>
+<label>Fig 3</label>
+<caption>
+<title>Normalized forward masking as a function of probe-masker separation.</title>
+<p>The same as <xref ref-type="fig" rid="pone.0165476.g002">Fig 2</xref>. The y axis shows normalized forward masking, i.e., the amount of forward masking at each probe-masker separation divided by forward masking produced by the on-site masker (0 mm separation).</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g003" xlink:type="simple"/>
+</fig>
+<p>There were two sources of variance in the masking slopes, one between subjects and one between stimulation sites. Univariate general linear models were used to analyze whether the thresholds of various stimuli accounted for the between-subject and between-site variance of the masking slopes. The models used the forward-masking slopes as the dependent variable, subjects as the fixed variable, and threshold as the covariate. It is important to distinguish the between-subject and between-site effects, because only if thresholds explain the between-site variance in the masking slopes, would it provide rationale for using the thresholds to select stimulation sites in the processor maps (Experiment 2). The likelihood of each threshold explaining the between-site and between-subject variance in the masking slopes is indicated by the <italic>p</italic> values in <xref ref-type="table" rid="pone.0165476.t003">Table 3</xref>. The total variance in the masking slopes accounted for by thresholds of various stimuli (R<sup>2</sup>) is also given in <xref ref-type="table" rid="pone.0165476.t003">Table 3</xref>. Because both sources of variance were examined in the model, the correlation coefficient squared (R<sup>2</sup>) was adjusted for degree of freedom. The scatter plots of the thresholds of various stimuli against the masking slopes are shown in <xref ref-type="fig" rid="pone.0165476.g004">Fig 4</xref> with the adjusted R<sup>2</sup>. The between-site variance in the masking slopes was accounted for by the thresholds of the two low-rate and the two short-duration stimuli. The general trend was that the predictive strength of threshold for spatial selectivity progressively decreased from the low-rate stimuli, to the short and high-rate stimuli, and to the high-rate and long stimuli. The strongest correlation was observed for thresholds detecting an 80-pps train.</p>
+<fig id="pone.0165476.g004" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g004</object-id>
+<label>Fig 4</label>
+<caption>
+<title>Scatter plots of thresholds versus the slopes of the normalized forward-masking functions.</title>
+<p>Threshold stimulus type is indicated by the y-axis label. Symbols indicate individual ears. The R<sup>2</sup> values were those that were adjusted for examining two sources of variation in the general linear models. The R<sup>2</sup> values indicate the strength of correlation between the threshold and masking slopes across sites and ears.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g004" xlink:type="simple"/>
+</fig>
+<table-wrap id="pone.0165476.t003" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.t003</object-id>
+<label>Table 3</label> <caption><title>Univariate general linear models (dependent variable: forward masking slopes).</title></caption>
+<alternatives>
+<graphic id="pone.0165476.t003g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.t003" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center">Stimuli category</th>
+<th align="center">Threshold predictor (pps/ms)</th>
+<th align="center">Between stimulation sites (<italic>p</italic> value)</th>
+<th align="center">Between subjects(<italic>p</italic> value)</th>
+<th align="center">Corrected model (<italic>p</italic> value)</th>
+<th align="center">R<sup>2</sup></th>
+<th align="center">Adjusted R<sup>2</sup></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="2">Low rate</td>
+<td align="center">40/250</td>
+<td align="center"><underline><italic>0</italic>.<italic>002</italic></underline></td>
+<td align="center">0.233</td>
+<td align="center">0.141</td>
+<td align="center">0.636</td>
+<td align="center">0.303</td>
+</tr>
+<tr>
+<td align="center">80/250</td>
+<td align="center"><underline><italic>&lt; 0</italic>.<italic>0001</italic></underline><xref ref-type="table-fn" rid="t003fn001"><sup>a</sup></xref></td>
+<td align="center">0.077</td>
+<td align="center">0.025</td>
+<td align="center">0.753</td>
+<td align="center">0.526</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Short and high rate</td>
+<td align="center">640/15.625</td>
+<td align="center"><underline><italic>0</italic>.<italic>003</italic></underline></td>
+<td align="center">0.281</td>
+<td align="center">0.18</td>
+<td align="center">0.613</td>
+<td align="center">0.258</td>
+</tr>
+<tr>
+<td align="center">640/31.25</td>
+<td align="center"><underline><italic>0</italic>.<italic>005</italic></underline></td>
+<td align="center">0.35</td>
+<td align="center">0.221</td>
+<td align="center">0.592</td>
+<td align="center">0.218</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">Long and high rate</td>
+<td align="center">640/250</td>
+<td align="center">0.05</td>
+<td align="center">0.681</td>
+<td align="center">0.651</td>
+<td align="center">0.419</td>
+<td align="center">0.114</td>
+</tr>
+<tr>
+<td align="center">900/500</td>
+<td align="center">0.143</td>
+<td align="center">0.847</td>
+<td align="center">0.852</td>
+<td align="center">0.325</td>
+<td align="center">0.293</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+<table-wrap-foot>
+<fn id="t003fn001"><p><sup>a</sup> The underlined <italic>p</italic> values reached statistical significance after Bonferroni correction for multiple correlations (p &lt; 0.008).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Pearson’s correlations were performed for all possible pairs of thresholds. The correlation coefficients are shown in <xref ref-type="table" rid="pone.0165476.t004">Table 4</xref>. All correlations were significant after controlling for the family-wise Type I error by performing Bonferroni corrections (all <italic>p</italic> values &lt; 0.003).</p>
+<table-wrap id="pone.0165476.t004" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.t004</object-id>
+<label>Table 4</label> <caption><title>Pearson's correlation between thresholds of various stimuli.</title></caption>
+<alternatives>
+<graphic id="pone.0165476.t004g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.t004" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center">pps/ms</th>
+<th align="center">40/250</th>
+<th align="center">80/250</th>
+<th align="center">640/15.625</th>
+<th align="center">640/31.25</th>
+<th align="center">640/250</th>
+<th align="center">900/500</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">40/250</td>
+<td align="center">1</td>
+<td align="center">0.94</td>
+<td align="center">0.91</td>
+<td align="center">0.83</td>
+<td align="center">0.72</td>
+<td align="center">0.64</td>
+</tr>
+<tr>
+<td align="center">80/250</td>
+<td align="center"/>
+<td align="center">1</td>
+<td align="center">0.97</td>
+<td align="center">0.91</td>
+<td align="center">0.83</td>
+<td align="center">0.72</td>
+</tr>
+<tr>
+<td align="center">640/15.625</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">1</td>
+<td align="center">0.95</td>
+<td align="center">0.9</td>
+<td align="center">0.79</td>
+</tr>
+<tr>
+<td align="center">640/31.25</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">1</td>
+<td align="center">0.91</td>
+<td align="center">0.79</td>
+</tr>
+<tr>
+<td align="center">640/250</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">1</td>
+<td align="center">0.9</td>
+</tr>
+<tr>
+<td align="center">900/500</td>
+<td align="center"> </td>
+<td align="center"> </td>
+<td align="center"> </td>
+<td align="center"> </td>
+<td align="center"> </td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+</table-wrap>
+</sec>
+<sec id="sec008">
+<title>Experiment 2</title>
+<p>The 80-pps thresholds, which most strongly predicted the masking slopes, were measured for the whole electrode array for each ear, except for stimulation sites that had already been turned off in the subject’s clinical map (<xref ref-type="fig" rid="pone.0165476.g005">Fig 5</xref>). The across-site variation in the 80-pps thresholds was larger for some ears than the others, ranging from 0.6 to 2.8 dB in standard deviations with a mean of 1.67 dB. Compared to the thresholds measured in the clinical maps using the default 500-ms 900-pps parameters, the across-site variation in the 80-pps thresholds was significantly greater [t (11) = -2.9, p = 0.01].</p>
+<fig id="pone.0165476.g005" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g005</object-id>
+<label>Fig 5</label>
+<caption>
+<title>Thresholds of the 80-pps 250-ms pulse train as a function of stimulation sites.</title>
+<p>Stimulation sites deactivated in experimental map 1 are shown in grey. The five randomly chosen stimulation sites deactivated in experimental map 2 are indicated by the square symbol.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g005" xlink:type="simple"/>
+</fig>
+<p>In <xref ref-type="fig" rid="pone.0165476.g005">Fig 5</xref>, the five stimulation sites with the highest 80-pps thresholds that were turned off in experimental map 1 were indicated by the grey color. Six subjects were tested for an experimental map 2 where five randomly chosen stimulation sites were turned off as indicated by the square symbol. <xref ref-type="fig" rid="pone.0165476.g006">Fig 6</xref> shows speech recognition for TIMIT sentences in quiet and SRTs for CUNY sentence measured using the subjects’ clinical map and the two experimental maps. Repeated measure ANOVAs were performed to examine whether the experimental maps had a significant effect on SRTs and sentence recognition in quiet. Results showed that SRTs were significantly different across the map conditions [F (2) = 7.02, p = 0.01], so was recognition for the TIMIT sentences in quiet [F (2) = 6.22, p = 0.01]. Planned comparisons showed that relative to the clinical map, experimental map 1 significantly improved subjects’ SRTs [F (1) = 10.76, p = 0.02]. Although the group mean performance with experimental map 2 was worse than that with the clinical map, the difference was not statistically significant [F (1) = 0.943, p = 0.37]. Similarly for TIMIT sentences in quiet, performance with experimental map 1 significantly improved relative to that using the clinical map [F (1) = 9.18, p = 0.02]. The reduced performance with experimental map 2 relative to that with the clinical map was not statistically significant [F (1) = 0.733, p = 0.43]. On average, SRTs improved by 4.01 dB and recognition of the TIMIT sentences improved by 11.14 percentage points with the deactivation based on the 80-pps thresholds.</p>
+<fig id="pone.0165476.g006" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0165476.g006</object-id>
+<label>Fig 6</label>
+<caption>
+<title>Speech recognition results.</title>
+<p>SRTs (top panel) and percent correct scores for TIMIT sentences in quiet (bottom panel) are shown for individual subjects as well as the group mean using the clinical map (black bars), experimental map 1 (grey bars), and experimental map 2 (white bars). The error bars represent standard error.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0165476.g006" xlink:type="simple"/>
+</fig>
+</sec>
+</sec>
+<sec id="sec009" sec-type="conclusions">
+<title>Discussion</title>
+<p>One of the greatest obstacles that limit the performance with cochlear implants is the lack of channel independence. This study examined the potential of using monopolar thresholds to estimate spatial selectivity of neural excitation in CI users. The results showed that the predictive power of the thresholds for spatial selectivity of neural excitation is dependent on parameters of the stimulus used for measuring the threshold. When neural responses to the stimulus is not likely limited by the temporal inhibitive factors such as refractoriness and adaptation, monopolar detection thresholds are strongly correlated with the slopes of the forward masking patterns. With the deactivation of the high-threshold stimulation sites estimated to produce channel interaction, speech recognition significantly improved both in quiet and in noise.</p>
+<sec id="sec010">
+<title>Predictive power of monopolar thresholds</title>
+<p>In the current study, three types of pulse trains contrasted in stimulation rate and duration (<xref ref-type="table" rid="pone.0165476.t002">Table 2</xref>) were used to measure detection thresholds in monopolar stimulation. Thresholds for various stimulus types were then correlated with the slopes of the forward-masking functions to examine if they accounted for the between-subject and between-site variance in the masking slopes. Consistent with the hypothesis, the strongest predictor for spatial selectivity was threshold for the low-rate stimuli, i.e., 40 pps and 80 pps trains with a duration of 250 ms. From Figs <xref ref-type="fig" rid="pone.0165476.g001">1</xref> and <xref ref-type="fig" rid="pone.0165476.g003">3</xref>, it can be seen that, within subjects, the stimulation site(s) that demonstrated a relatively broader masking pattern was always measured with a higher low-rate threshold. When the masking patterns were similar, their low-rate thresholds were also similar (S1L). However, when the threshold stimulus was increased in rate or duration, the differences in measured thresholds diminished (e.g., S5L, S6R, S7R, S9L), making these thresholds not as capable of differentiating sites that contrasted in spread of excitation. In other cases, the sign of the threshold difference between sites even reversed such as seen for S1L and S8R depending on stimulus type. For example, site 5 of S8R demonstrated a narrow masking pattern, which was reflected in its low low-rate threshold. However, one of the high-rate thresholds (HR1) measured at site 5 was found higher compared to site 12, the broad excitation site. Thresholds for the high-rate stimuli in these cases predicted a completely opposite spatial neural excitation patterns. The different across-site variation patterns in threshold produced stronger inter-correlation between some threshold pairs than others (<xref ref-type="table" rid="pone.0165476.t004">Table 4</xref>).</p>
+<p>The following provides some plausible explanations for the systematic change in the correlation strength between detection thresholds of the various stimulus types and spatial selectivity of neural excitation. At low rates, the interpulse intervals of these stimuli were likely long enough that neural responses to the stimuli did not involve any interpulse interaction. That is, the neurons would always be able to recover in time from their prior activity to respond to pulse that follows, based on what is known about the relative refractory period of the electrically stimulated auditory nerve [<xref ref-type="bibr" rid="pone.0165476.ref005">5</xref>, <xref ref-type="bibr" rid="pone.0165476.ref006">6</xref>, <xref ref-type="bibr" rid="pone.0165476.ref026">26</xref>]. The inhibitive effects of the sub-threshold pulses are also likely to be small given the large interpulse interval [<xref ref-type="bibr" rid="pone.0165476.ref007">7</xref>, <xref ref-type="bibr" rid="pone.0165476.ref027">27</xref>]. Within a time period following stimulus onset, the number of spikes that single neurons generate following the low rates of stimulation would not be large enough for the neurons to adapt to their spiking rates [<xref ref-type="bibr" rid="pone.0165476.ref011">11</xref>, <xref ref-type="bibr" rid="pone.0165476.ref012">12</xref>, <xref ref-type="bibr" rid="pone.0165476.ref028">28</xref>]. Thresholds of the low-rate stimuli therefore were relatively free of any neural temporal response variables and were mostly subject to the spatial effects such as electrode-neuron distance, nerve loss or impedance. It is unclear however why the correlation with the masking patterns would be stronger for the 80-pps than the 40-pps thresholds.</p>
+<p>When the pulses in the low-rate stimuli were pressed in time, such that the same number of pulses was presented in shorter time windows, i.e., 15.625 ms and 31.25 ms at 640 pps, neural responses to the stimulus become subject to interpulse interactions. If the high-rate stimulation continues for a long period of time, neural responses to the stimulus become subject to an additional factor of spike-rate adaptation or even central inhibition. With short interpulse intervals, excitability of the neurons can be reduced after they have fired to a preceding pulse, or have been desensitized by a sub-threshold one. Due to the differences in the absolute and relative refractory period of the auditory fibers, neural responses to high-rate pulse trains (400-2000 pps) typically exhibit an oscillating pattern in amplitudes [<xref ref-type="bibr" rid="pone.0165476.ref028">28</xref>–<xref ref-type="bibr" rid="pone.0165476.ref029">29</xref>]. With long stimulus duration, ECAP (electrically evoked compound action potential) amplitude can significantly reduce 30 ms into the stimulus at a rate of 500 pps, equivalent to stimulation of 15 pulses [<xref ref-type="bibr" rid="pone.0165476.ref028">28</xref>–<xref ref-type="bibr" rid="pone.0165476.ref029">29</xref>]. The more temporal factors that are involved in detection, the more “noisy” the threshold would be in reflecting any differences in the spatial spread of excitation for different electrodes. Further, as mentioned above, high-rate thresholds were often quite similar for stimulation sites that contrast greatly in spatial excitation patterns (<xref ref-type="fig" rid="pone.0165476.g001">Fig 1</xref>). In extreme cases, threshold was found lower at a broad stimulation site compared to that with narrow stimulation. This is perhaps because a broad excitation pattern (not in case of sparse neural survival), can release some of the temporal constrains on single fibers by providing a larger number of excitable neurons in response to high-rate stimulation. Previous findings [<xref ref-type="bibr" rid="pone.0165476.ref013">13</xref>] (and those observed in the current study) have suggested that detection threshold decreases more steeply with increasing rate with a broader stimulation pattern. ECAP growth functions were also found to be the steepest in the middle of the electrode array [<xref ref-type="bibr" rid="pone.0165476.ref030">30</xref>], where stimulation was often distant and broad. Broad stimulation may similarly reduce neural fatigue by exciting a large number of neurons thus lowering the amount of stimulation each neuron receives which in turn lowers their spiking rate [<xref ref-type="bibr" rid="pone.0165476.ref031">31</xref>]. Since a broad stimulation pattern can facilitate detection and lower threshold when stimulation is of high rate or long duration, these thresholds would not be as accurate for estimating the spatial excitation patterns. Threshold thus can be a complex function of the spatial factors, interpulse interactions (refractoriness and sub-threshold adaptation), and spike-rate adaptation, depending on stimulus parameters.</p>
+<p>Taking together, the systematically weakened relationship between monopolar thresholds and the measure of spatial selectivity of neural excitation seems to be attributed to (1) the extent to which detection depends on the neural temporal response characteristics, and (2) the extent to which the spread of excitation facilitates detection when neural responses are inhibited by refractoriness and adaptation.</p>
+</sec>
+<sec id="sec011">
+<title>Monopolar versus focused stimulation</title>
+<p>The weak or lack of correlation between monopolar thresholds and speech recognition and other psychophysical measures [<xref ref-type="bibr" rid="pone.0165476.ref032">32</xref>–<xref ref-type="bibr" rid="pone.0165476.ref033">33</xref>] has been attributed to the possibility that monopolar thresholds are not sensitive to the conditions local to the stimulation sites because the current is returned to remote ground electrodes. Previous studies have demonstrated that the relationship between thresholds and psychophysical tuning curves can be improved if a more focused stimulation mode is used where a portion of the current is returned to the intracochlear electrodes adjacent to the active ones. Bierer and colleagues [<xref ref-type="bibr" rid="pone.0165476.ref033">33</xref>–<xref ref-type="bibr" rid="pone.0165476.ref034">34</xref>] showed that psychophysical or EABR (electrically evoked auditory brainstem response) thresholds measured with partial tripolar configuration more strongly predicted the slopes of the apical side of forward-masked psychophysical tuning curves than those measured with monopolar stimulation. The results of the current study suggest that the weak correlation between the monopolar thresholds and the spread of excitation measure might also be due to stimulus parameters. It remains to be tested whether the predictive power of the low-rate thresholds for spread of excitation measures improves when a more focused stimulation mode is used.</p>
+</sec>
+<sec id="sec012">
+<title>Across-site variation pattern in the low-rate thresholds</title>
+<p>The 80-pps threshold, which was the strongest predictor for spread of neural excitation, was measured across the stimulation sites for all ears. On average, the across-site variation in the 80-pps thresholds was significantly greater compared to that in the clinical thresholds that used the default 900-pps 500-ms parameters. This could be partly due to the diminished differences in thresholds when threshold stimulus is increased in rate or duration. As discussed above, a broad stimulation pattern facilitates detection by providing more excitable neurons that are not in an inhibited status, thus reducing the threshold difference compared to sites that receive narrow stimulation. It should be noted however that interpolation of threshold levels across electrodes that is often performed in clinical fitting can also reduce the across-site variation in the clinical thresholds. It would also be interesting to compare across-site variation patterns in the monopolar low-rate thresholds and focused thresholds.</p>
+</sec>
+<sec id="sec013">
+<title>The effect of deactivation of stimulation sites</title>
+<p>Experiment 2 examined the effect of deactivating stimulation sites based on the 80-pps thresholds (experimental map 1) and stimulation sites that were randomly chosen (experimental map 2). Deactivation of the stimulation sites resulted in an automatic reallocation of frequencies to the remaining active electrodes, such that the bandwidths assigned to the remaining stimulation sites were broadened. Using the experimental map that deactivated the five electrodes measured with the highest 80-pps thresholds, the majority of the subjects achieved improved SRTs and speech recognition in quiet. The averaged group performance was significantly better using experimental map 1 than the clinical map that had all electrodes active. Note that the distribution of the deactivated electrodes did not seem to contribute to performance. Deactivating more electrodes in the apical region did not produce performance improvement any different than deactivating more electrodes in the basal region, which suggests that it was not the tonotopic location but the condition at the location that contributed to speech recognition in ears with pathology. Random deactivation was detrimental in many cases, but for some subjects, performance did improve although the improvement was smaller than that resulted from turning off the five electordes with the highest thresholds. For those subjects who benefited from the random deactivation, it seems that simply increasing the distance between any pair of active electrodes improved performance, which could suggest overall excessive channel interaction. The group mean with random deactivation was worse than that using the clinical map, but the difference was not significant perhaps due to the small sample size tested for experimental map 2. The results suggested that caution should be used if random deactivation was to be used, as it might be detrimental for some subjects, or it might not be as effective as targeting sites that produce the greatest interaction.</p>
+<p>If channel interaction is present, a given neural population would receive and process a wider than expected band of speech information, because the neurons must process pulse trains delivered by the closest electrode as well as those imposed by the distant ones. This however, is not equivalent to simply stimulating the same subpopulation of neurons with a broadened frequency band, because with deactivation, the fewer stimulation sites each assigned with a relatively wide band produces better performance than using all stimulation sites that interact. These results seem to suggest that channel interaction might cause distortions in neural coding of the speech signal. When a subpopulation of neurons receives modulated pulse trains from multiple electrodes, the effective rate at which the neurons are being stimulated could be far greater than the single-electrode rate of 900 pps. As discussed earlier, multiple inhibitive factors can cause the neurons to reduce excitability in response to high-rate stimulation. If the pulses from remote electrodes are sub-threshold to the subpopulation of neurons, sub-threshold adaptation could occur preventing the neurons from responding to the pulses delivered by the closest electrode. The possible spatial summation of stimulation could explain why a full-array activation might not necessarily be optimal. The number of electrodes needed to be deactivated for optimal speech results is perceivably different for each ear given the individual differences in pathology and electrode position patterns. The fact that some subjects benefited from random deactivation suggests that for those individuals turning off five electrodes might not be sufficient. Because the thresholds were only predictive of the between-electrode variations in spread of excitation and not the between-subject variation, it has not been possible to determine the amount of deactivation needed based on the absolute threshold levels. The effects of deactivation were also acute in that the subjects were tested for the experimental maps without adapting to the changes in frequency allocation. It is possible that a greater effect would be observed if some experience were gained with the experimental maps.</p>
+<p>There has not been consistent results indicating a relationship between measures of spatial selectivity of neural excitation and speech recognition across subjects [<xref ref-type="bibr" rid="pone.0165476.ref030">30</xref>]. The slopes of the spatial tuning curves averaged from three tonotopic locations for example did not correlate with the subjects’ speech recognition performance [<xref ref-type="bibr" rid="pone.0165476.ref016">16</xref>]. One explanation for the lack of correlation is that the sampled locations were not always representative of the spatial neural excitation pattern on the entire array. Another possibility is that the across-subjects correlation was masked by subject variables such as cognitive abilities.</p>
+<p>Site-selection strategies based on other psychophysical measures such as amplitude modulation detection thresholds [<xref ref-type="bibr" rid="pone.0165476.ref035">35</xref>–<xref ref-type="bibr" rid="pone.0165476.ref036">36</xref>] and CT scans [<xref ref-type="bibr" rid="pone.0165476.ref037">37</xref>–<xref ref-type="bibr" rid="pone.0165476.ref038">38</xref>] have also shown to improve speech recognition. It is yet to be examined whether these measures share the same underlying mechanisms as detection thresholds. For example, it is unknown whether the difficulty with detecting amplitude modulation is related to the detrimental effect of current spread or other variables that might also be important for speech recognition with cochlear implants. Focused stimulation has also been proposed to decrease channel interaction, although it has not consistently provided benefit relative to monopolar stimulation [<xref ref-type="bibr" rid="pone.0165476.ref039">39</xref>–<xref ref-type="bibr" rid="pone.0165476.ref040">40</xref>]. Different from electrode deactivation, the outcome of focused stimulation may depend on whether the small-size subgroup of neurons is healthy and whether they are able to process normal stimulation rates without excessive adaptation.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ack>
+<p>We thank our dedicated subjects with cochlear implants who participated in the study, and Lisa Raho for assisting with data collection. We are also very grateful for the comments and constructive suggestions provided by the two anonymous reviewers.</p>
+</ack>
+<ref-list>
+<title>References</title>
+<ref id="pone.0165476.ref001"><label>1</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Friesen</surname> <given-names>LM</given-names></name>, <name name-style="western"><surname>Shannon</surname> <given-names>RV</given-names></name>, <name name-style="western"><surname>Baskent</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Wang</surname> <given-names>X</given-names></name>. <article-title>Speech recognition in noise as a function of the number of spectral channels: Comparison of acoustic hearing and cochlear implants</article-title>. <source>J Acoust Soc Am</source>. <year>2001</year>; <volume>110</volume>: <fpage>1150</fpage>–<lpage>1163</lpage>. <object-id pub-id-type="pmid">11519582</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref002"><label>2</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Fu</surname> <given-names>QJ</given-names></name>, <name name-style="western"><surname>Nogaki</surname> <given-names>G</given-names></name>. <article-title>Noise susceptibility of cochlear implant users: The role of spectral resolution and smearing</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2005</year>; <volume>6</volume>: <fpage>19</fpage>–<lpage>27</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-004-5024-3" xlink:type="simple">10.1007/s10162-004-5024-3</ext-link></comment> <object-id pub-id-type="pmid">15735937</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref003"><label>3</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Nadol</surname> <given-names>JB</given-names> <suffix>Jr</suffix></name>. <article-title>Patterns of neural degeneration in the human cochlea and auditory nerve: Implications for cochlear implantation</article-title>. <source>Otolaryngol Head Neck Surg</source>. <year>1997</year>; <volume>117</volume>: <fpage>220</fpage>–<lpage>228</lpage>. <object-id pub-id-type="pmid">9334769</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref004"><label>4</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Long</surname> <given-names>CJ</given-names></name>, <name name-style="western"><surname>Holden</surname> <given-names>TA</given-names></name>, <name name-style="western"><surname>McClelland</surname> <given-names>GH</given-names></name>, <name name-style="western"><surname>Parkinson</surname> <given-names>WS</given-names></name>, <name name-style="western"><surname>Shelton</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Kelsall</surname> <given-names>DC</given-names></name>, <etal>et al</etal>. <article-title>Examining the electro-neural interface of cochlear implant users using psychophysics, CT scans, and speech understanding</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2014</year>; <volume>15</volume>: <fpage>293</fpage>–<lpage>304</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-013-0437-5" xlink:type="simple">10.1007/s10162-013-0437-5</ext-link></comment> <object-id pub-id-type="pmid">24477546</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref005"><label>5</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Miller</surname> <given-names>CA</given-names></name>, <name name-style="western"><surname>Abbas</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Robinson</surname> <given-names>BK</given-names></name>. <article-title>Response properties of the refractory auditory nerve fiber</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2001</year>; <volume>2</volume>: <fpage>216</fpage>–<lpage>232</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s101620010083" xlink:type="simple">10.1007/s101620010083</ext-link></comment> <object-id pub-id-type="pmid">11669395</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref006"><label>6</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Cartee</surname> <given-names>LA</given-names></name>, <name name-style="western"><surname>van den Honert</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Finley</surname> <given-names>CC</given-names></name>, <name name-style="western"><surname>Miller</surname> <given-names>RL</given-names></name>. <article-title>Evaluation of a model of the cochlear neural membrane. I. Physiological measurement of membrane characteristics in response to intrameatal electrical stimulation</article-title>. <source>Hear Res</source>. <year>2000</year>; <volume>146</volume>: <fpage>143</fpage>–<lpage>152</lpage>. <object-id pub-id-type="pmid">10913891</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref007"><label>7</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Miller</surname> <given-names>CA</given-names></name>, <name name-style="western"><surname>Woo</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Abbas</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Hu</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Robinson</surname> <given-names>BK</given-names></name>. <article-title>Neural masking by sub-threshold electric stimuli: Animal and computer model results</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2011</year>; <volume>12</volume>: <fpage>219</fpage>–<lpage>232</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-010-0249-9" xlink:type="simple">10.1007/s10162-010-0249-9</ext-link></comment> <object-id pub-id-type="pmid">21080206</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref008"><label>8</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Cohen</surname> <given-names>LT</given-names></name>. <article-title>Practical model description of peripheral neural excitation in cochlear implant recipients: 5. Refractory recovery and facilitation</article-title>. <source>Hear Res</source>. <year>2009</year>; <volume>248</volume>: <fpage>1</fpage>–<lpage>14</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1016/j.heares.2008.11.007" xlink:type="simple">10.1016/j.heares.2008.11.007</ext-link></comment> <object-id pub-id-type="pmid">19110048</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref009"><label>9</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Cartee</surname> <given-names>LA</given-names></name>, <name name-style="western"><surname>Miller</surname> <given-names>CA</given-names></name>, <name name-style="western"><surname>van den Honert</surname> <given-names>C</given-names></name>. <article-title>Spiral ganglion cell site of excitation I: Comparison of scala tympani and intrameatal electrode responses</article-title>. <source>Hear Res</source>. <year>2006</year>; <volume>215</volume>:<fpage>10</fpage>–<lpage>21</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1016/j.heares.2006.02.012" xlink:type="simple">10.1016/j.heares.2006.02.012</ext-link></comment> <object-id pub-id-type="pmid">16624511</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref010"><label>10</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Middlebrooks</surname> <given-names>JC</given-names></name>. <article-title>Effects of cochlear-implant pulse rate and inter-channel timing on channel interactions and thresholds</article-title>. <source>J Acoust Soc Am</source>. <year>2004</year>; <volume>116</volume>: <fpage>452</fpage>–<lpage>468</lpage>. <object-id pub-id-type="pmid">15296005</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref011"><label>11</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Killian</surname> <given-names>MJP</given-names></name>, <name name-style="western"><surname>Klis</surname> <given-names>SFL</given-names></name>, <name name-style="western"><surname>Smoorenburg</surname> <given-names>GF</given-names></name>. <article-title>Adaptation in the compound action potential response of the guinea pig VIIIth nerve to electrical stimulation</article-title>. <source>Hear Res</source>. <year>1994</year>; <volume>81</volume>: <fpage>66</fpage>–<lpage>82</lpage>. <object-id pub-id-type="pmid">7737931</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref012"><label>12</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zhang</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Miller</surname> <given-names>CA</given-names></name>, <name name-style="western"><surname>Robinson</surname> <given-names>BK</given-names></name>, <name name-style="western"><surname>Abbas</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Hu</surname> <given-names>N</given-names></name>. <article-title>Changes across time in spike rate and spike amplitude of auditory nerve fibers stimulated by electric pulse trains</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2007</year>; <volume>8</volume>: <fpage>356</fpage>–<lpage>372</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-007-0086-7" xlink:type="simple">10.1007/s10162-007-0086-7</ext-link></comment> <object-id pub-id-type="pmid">17562109</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref013"><label>13</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zhou</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Abbas</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Assouline</surname> <given-names>JG</given-names></name>. <article-title>Electrically evoked auditory brainstem response in peripherally myelin-deficient mice</article-title>. <source>Hear Res</source>. <year>1995</year>; <volume>88</volume>: <fpage>98</fpage>–<lpage>106</lpage>. <object-id pub-id-type="pmid">8576009</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref014"><label>14</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Cohen</surname> <given-names>LT</given-names></name>. <article-title>Practical model description of peripheral neural excitation in cochlear implant recipients: 5. Refractory recovery and facilitation</article-title>. <source>Hear Res</source>. <year>2009</year>; <volume>248</volume>: <fpage>1</fpage>–<lpage>14</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1016/j.heares.2008.11.007" xlink:type="simple">10.1016/j.heares.2008.11.007</ext-link></comment> <object-id pub-id-type="pmid">19110048</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref015"><label>15</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zhou</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Pfingst</surname> <given-names>BE.</given-names></name> <article-title>Evaluating multipulse integration as a neural-health correlate in human cochlear-implant users: Relationship to spatial selectivity</article-title>. <source>J Acoust Soc Am</source>. <year>2016</year>; <volume>140</volume>: <fpage>1537</fpage>–<lpage>1547</lpage>.</mixed-citation></ref>
+<ref id="pone.0165476.ref016"><label>16</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Nelson</surname> <given-names>DA</given-names></name>, <name name-style="western"><surname>Kreft</surname> <given-names>HA</given-names></name>, <name name-style="western"><surname>Anderson</surname> <given-names>ES</given-names></name>, <name name-style="western"><surname>Donaldson</surname> <given-names>GS</given-names></name>. <article-title>Spatial tuning curves from apical, middle, and basal electrodes in cochlear implant users</article-title>. <source>J Acoust Soc Am</source>. <year>2011</year>; <volume>129</volume>: <fpage>3916</fpage>–<lpage>3933</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1121/1.3583503" xlink:type="simple">10.1121/1.3583503</ext-link></comment> <object-id pub-id-type="pmid">21682414</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref017"><label>17</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chatterjee</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Shannon</surname> <given-names>RV</given-names></name>. <article-title>Forward masked excitation patterns in multielectrode electrical stimulation</article-title>. <source>J Acoust Soc Am</source>. <year>1998</year>; <volume>103</volume>: <fpage>2565</fpage>–<lpage>2572</lpage>. <object-id pub-id-type="pmid">9604350</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref018"><label>18</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Boex</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Kos</surname> <given-names>MI</given-names></name>, <name name-style="western"><surname>Pelizzone</surname> <given-names>M</given-names></name>. <article-title>Forward masking in different cochlear implant systems</article-title>. <source>J Acoust Soc Am</source>. <year>2003</year>; <volume>114</volume>: <fpage>2058</fpage>–<lpage>2065</lpage>. <object-id pub-id-type="pmid">14587605</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref019"><label>19</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Kwon</surname> <given-names>BJ</given-names></name>, <name name-style="western"><surname>van den Honert</surname> <given-names>C</given-names></name>. <article-title>Effect of electrode configuration on psychophysical forward masking in cochlear implant listeners</article-title>. <source>J Acoust Soc Am</source>. <year>2006</year>; <volume>119</volume>: <fpage>2994</fpage>–<lpage>3002</lpage>. <object-id pub-id-type="pmid">16708955</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref020"><label>20</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dingemanse</surname> <given-names>JG</given-names></name>, <name name-style="western"><surname>Frijns</surname> <given-names>JH</given-names></name>, <name name-style="western"><surname>Briaire</surname> <given-names>JJ</given-names></name>. <article-title>Psychophysical assessment of spatial spread of excitation in electrical hearing with single and dual electrode contact maskers</article-title>. <source>Ear Hear</source>. <year>2006</year>; <volume>27</volume>: <fpage>645</fpage>–<lpage>657</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/01.aud.0000246683.29611.1b" xlink:type="simple">10.1097/01.aud.0000246683.29611.1b</ext-link></comment> <object-id pub-id-type="pmid">17086076</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref021"><label>21</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hughes</surname> <given-names>ML</given-names></name>, <name name-style="western"><surname>Stille</surname> <given-names>LJ</given-names></name>. <article-title>Psychophysical versus physiological spatial forward masking and the relation to speech perception in cochlear implants</article-title>. <source>Ear Hear</source>. <year>2008</year>; <volume>29</volume>: <fpage>435</fpage>–<lpage>452</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/AUD.0b013e31816a0d3d" xlink:type="simple">10.1097/AUD.0b013e31816a0d3d</ext-link></comment> <object-id pub-id-type="pmid">18344869</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref022"><label>22</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>McKay</surname> <given-names>CM</given-names></name>. <article-title>Forward masking as a method of measuring place specificity of neural excitation in cochlear implants: A review of methods and interpretation</article-title>. <source>J Acoust Soc Am</source>. <year>2012</year>; <volume>131</volume>: <fpage>2209</fpage>–<lpage>2224</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1121/1.3683248" xlink:type="simple">10.1121/1.3683248</ext-link></comment> <object-id pub-id-type="pmid">22423717</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref023"><label>23</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>McKay</surname> <given-names>CM</given-names></name>, <name name-style="western"><surname>Chandan</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Akhoun</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Sicilliano</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Kluk</surname> <given-names>K</given-names></name>. <article-title>Can ECAP measures be used for totally objective programming of cochlear implants?</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2013</year>; <volume>14</volume>: <fpage>879</fpage>–<lpage>890</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-013-0417-9" xlink:type="simple">10.1007/s10162-013-0417-9</ext-link></comment> <object-id pub-id-type="pmid">24048907</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref024"><label>24</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Boothroyd</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Hanin</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Hnath</surname> <given-names>T.</given-names></name> <chapter-title>A sentence test of speech perception: Reliability, set equivalence, and short term learning</chapter-title>. <publisher-loc>New York City</publisher-loc>: <publisher-name>City University of New York</publisher-name>; <year>1986</year>.</mixed-citation></ref>
+<ref id="pone.0165476.ref025"><label>25</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Garofolo</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Lamel</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Fisher</surname> <given-names>W</given-names></name>, <name name-style="western"><surname>Fiscus</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Pallett</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Dahlgren</surname> <given-names>N</given-names></name>, <etal>et al</etal>. <chapter-title>TIMIT acoustic–phonetic continuous speech corpus LDC93S1</chapter-title>. <publisher-loc>Philadelphia</publisher-loc>: <publisher-name>Linguistic Data Consortium</publisher-name>; <year>1993</year>.</mixed-citation></ref>
+<ref id="pone.0165476.ref026"><label>26</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Stypulkowski</surname> <given-names>PH</given-names></name>, <name name-style="western"><surname>van den Honert</surname> <given-names>C</given-names></name>. <article-title>Physiological properties of the electrically stimulated auditory nerve. I. Compound action potential recordings</article-title>. <source>Hear Res</source>. <year>1984</year>; <volume>14</volume>: <fpage>205</fpage>–<lpage>223</lpage>. <object-id pub-id-type="pmid">6480510</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref027"><label>27</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Boulet</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>White</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Bruce</surname> <given-names>IC</given-names></name>. <article-title>Temporal considerations for stimulating spiral ganglion neurons with cochlear implants</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2015</year>; <volume>17</volume>: <fpage>1</fpage>–<lpage>17</lpage>.</mixed-citation></ref>
+<ref id="pone.0165476.ref028"><label>28</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Wilson</surname> <given-names>BS</given-names></name>, <name name-style="western"><surname>Finley</surname> <given-names>CC</given-names></name>, <name name-style="western"><surname>Lawson</surname> <given-names>DT</given-names></name>, <name name-style="western"><surname>Zerbi</surname> <given-names>M</given-names></name>. <article-title>Temporal representations with cochlear implants</article-title>. <source>Am J Otol</source>. <year>1997</year>; <volume>18</volume>: <fpage>S30</fpage>–<lpage>S34</lpage>. <object-id pub-id-type="pmid">9391587</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref029"><label>29</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hughes</surname> <given-names>ML</given-names></name>, <name name-style="western"><surname>Castioni</surname> <given-names>EE</given-names></name>, <name name-style="western"><surname>Goehring</surname> <given-names>JL</given-names></name>, <name name-style="western"><surname>Baudhuin</surname> <given-names>JL</given-names></name>. <article-title>Temporal response properties of the auditory nerve: Data from human cochlear-implant recipients</article-title>. <source>Hear Res</source>. <year>2012</year>; <volume>285</volume>: <fpage>46</fpage>–<lpage>57</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1016/j.heares.2012.01.010" xlink:type="simple">10.1016/j.heares.2012.01.010</ext-link></comment> <object-id pub-id-type="pmid">22326590</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref030"><label>30</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Tang</surname> <given-names>Q</given-names></name>, <name name-style="western"><surname>Benitez</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Zeng</surname> <given-names>FG</given-names></name>. <article-title>Spatial channel interactions in cochlear implants</article-title>. <source>J Neural Eng</source>. <year>2011</year>; <volume>8</volume>: <fpage>046029</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1088/1741-2560/8/4/046029" xlink:type="simple">10.1088/1741-2560/8/4/046029</ext-link></comment> <object-id pub-id-type="pmid">21750370</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref031"><label>31</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Woo</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Miller</surname> <given-names>CA</given-names></name>, <name name-style="western"><surname>Abbas</surname> <given-names>PJ</given-names></name>. <article-title>The dependence of auditory nerve rate adaptation on electric stimulus parameters, electrode position, and fiber diameter: A computer model study</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2010</year>; <volume>11</volume>: <fpage>283</fpage>–<lpage>296</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s10162-009-0199-2" xlink:type="simple">10.1007/s10162-009-0199-2</ext-link></comment> <object-id pub-id-type="pmid">20033248</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref032"><label>32</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfingst</surname> <given-names>BE</given-names></name>, <name name-style="western"><surname>Xu</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Thompson</surname> <given-names>CS</given-names></name>. <article-title>Across-site threshold variation in cochlear implants: Relation to speech recognition</article-title>. <source>Audiol Neurootol</source>. <year>2004</year>; <volume>9</volume>: <fpage>341</fpage>–<lpage>352</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1159/000081283" xlink:type="simple">10.1159/000081283</ext-link></comment> <object-id pub-id-type="pmid">15467287</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref033"><label>33</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Bierer</surname> <given-names>JA</given-names></name>, <name name-style="western"><surname>Faulkner</surname> <given-names>KF</given-names></name>. <article-title>Identifying cochlear implant channels with poor electrode-neuron interface: Partial tripolar, single-channel thresholds and psychophysical tuning curves</article-title>. <source>Ear Hear</source>. <year>2010</year>; <volume>31</volume>: <fpage>247</fpage>–<lpage>258</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/AUD.0b013e3181c7daf4" xlink:type="simple">10.1097/AUD.0b013e3181c7daf4</ext-link></comment> <object-id pub-id-type="pmid">20090533</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref034"><label>34</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Bierer</surname> <given-names>JA</given-names></name>, <name name-style="western"><surname>Faulker</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Tremblay</surname> <given-names>KL</given-names></name>. <article-title>Identifying cochlear implant channels with poor electrode-neuron interface: Electrically-evoked auditory brainstem responses measured with the partial tripolar configuration</article-title>. <source>Ear Hear</source>. <year>2011</year>; <volume>32</volume>: <fpage>436</fpage>–<lpage>444</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/AUD.0b013e3181ff33ab" xlink:type="simple">10.1097/AUD.0b013e3181ff33ab</ext-link></comment> <object-id pub-id-type="pmid">21178633</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref035"><label>35</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zhou</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Pfingst</surname> <given-names>BE</given-names></name>. <article-title>Psychophysically-based site selection coupled with dichotic stimulation improves speech recognition in noise with bilateral cochlear implants</article-title>. <source>J Acoust Soc Am</source>. <year>2012</year>; <volume>132</volume>: <fpage>994</fpage>–<lpage>1008</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1121/1.4730907" xlink:type="simple">10.1121/1.4730907</ext-link></comment> <object-id pub-id-type="pmid">22894220</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref036"><label>36</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Garadat</surname> <given-names>SN</given-names></name>, <name name-style="western"><surname>Zwolan</surname> <given-names>TA</given-names></name>, <name name-style="western"><surname>Pfingst</surname> <given-names>BE</given-names></name>. <article-title>Using temporal modulation sensitivity to select stimulation sites for processor maps in cochlear implant listeners</article-title>. <source>Audiol Neurootol</source>. <year>2013</year>; <volume>18</volume>: <fpage>247</fpage>–<lpage>260</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1159/000351302" xlink:type="simple">10.1159/000351302</ext-link></comment> <object-id pub-id-type="pmid">23881208</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref037"><label>37</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Labadie</surname> <given-names>RF</given-names></name>, <name name-style="western"><surname>Noble</surname> <given-names>JH</given-names></name>, <name name-style="western"><surname>Hedley-Williams</surname> <given-names>AJ</given-names></name>, <name name-style="western"><surname>Sunderhaus</surname> <given-names>LW</given-names></name>, <name name-style="western"><surname>Dawant</surname> <given-names>BM</given-names></name>, <name name-style="western"><surname>Gifford</surname> <given-names>RH</given-names></name>. <article-title>Results of postoperative, CT-based, electrode deactivation on hearing in prelingually deafened adult cochlear implant recipients</article-title>. <source>Otol Neurotol</source>. <year>2016</year>; <volume>37</volume>: <fpage>137</fpage>–<lpage>45</lpage> <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/MAO.0000000000000926" xlink:type="simple">10.1097/MAO.0000000000000926</ext-link></comment> <object-id pub-id-type="pmid">26719955</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref038"><label>38</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Noble</surname> <given-names>JH</given-names></name>, <name name-style="western"><surname>Hedley-Williams</surname> <given-names>AJ</given-names></name>, <name name-style="western"><surname>Sunderhaus</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Dawant</surname> <given-names>BM</given-names></name>, <name name-style="western"><surname>Labadie</surname> <given-names>RF</given-names></name>, <name name-style="western"><surname>Camarata</surname> <given-names>SM</given-names></name>, <etal>et al</etal>. <article-title>Initial results with image-guided cochlear implant programming in children</article-title>. <source>Otol Neurotol</source>. <year>2016</year>; <volume>37</volume>: <fpage>E63</fpage>–<lpage>E69</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1097/MAO.0000000000000909" xlink:type="simple">10.1097/MAO.0000000000000909</ext-link></comment> <object-id pub-id-type="pmid">26756157</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref039"><label>39</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfingst</surname> <given-names>BE</given-names></name>, <name name-style="western"><surname>Franck</surname> <given-names>KH</given-names></name>, <name name-style="western"><surname>Xu</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Bauer</surname> <given-names>EM</given-names></name>, <name name-style="western"><surname>Zwolan</surname> <given-names>TA</given-names></name>. <article-title>Effects of electrode configuration and place of stimulation on speech perception with cochlear prostheses</article-title>. <source>J Assoc Res Otolaryngol</source>. <year>2001</year>; <volume>2</volume>: <fpage>87</fpage>–<lpage>103</lpage> <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/s101620010065" xlink:type="simple">10.1007/s101620010065</ext-link></comment> <object-id pub-id-type="pmid">11550528</object-id></mixed-citation></ref>
+<ref id="pone.0165476.ref040"><label>40</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Srinivasan</surname> <given-names>AG</given-names></name>, <name name-style="western"><surname>Padilla</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Shannon</surname> <given-names>RV</given-names></name>, <name name-style="western"><surname>Landsberger</surname> <given-names>DM</given-names></name>. <article-title>Improving speech perception in noise with current focusing in cochlear implant users</article-title>. <source>Hear Res</source>. <year>2013</year>; <volume>299</volume>: <fpage>29</fpage>–<lpage>36</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1016/j.heares.2013.02.004" xlink:type="simple">10.1016/j.heares.2013.02.004</ext-link></comment> <object-id pub-id-type="pmid">23467170</object-id></mixed-citation></ref>
+</ref-list>
+</back>
+</article>
