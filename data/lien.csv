@@ -1,0 +1,15 @@
+row,study,ENI_Measure,Noise_ES,Noise_N,Quiet_ES,Quiet_N
+2,Goehring et al. (2019),Polarity_Effect,-0.41581553984693287,8,-0.6889143190510827,8
+5,Noble et al. (2014),CT_Image,0.016145057128663688,72,0.07612903225806451,72
+6,Saleh et al. (2013),Electrode_Discrimination,0.634,25,0.5053513629149524,20
+7,DeVries & Arenberg (2018),CT_Image,0.4502533881820622,9,0.29129797073456265,4
+10,Zhou (2017),Low-Rate Threshold,1.8331518979937398,8,,
+11,Zhou & Pfingst (2014),Modulation Detection Threshold,1.3396505276338961,9,,
+12,Noble et al. (2013),CT_Image,0.8268699295269798,10,0.6928716947334077,11
+14,Zhou (2019),Low-Rate Threshold,1.5187601957585646,9,1.0389363722697056,9
+17,Zhou & Pfingst (2012),Modulation Detection Threshold,1.4104265049696254,8,,
+18,Bierer & Litvak (2016),Partial Tripolar Threshold,0.3299844236454318,9,-0.05194035006784934,9
+21,Schvartz-Leyzac et al. (2021),ECAP IPG Effect,0.06643870600841584,18,,
+22,Henshall & McKay (2001),Multidimensional Pitch Scaling,-2.0294957183634637,3,1.2872340425531916,2
+31,Warren & Atcherson (2023),Electrode_Discrimination,1.949150624365773,12,0.6730191065307319,13
+34,McRackan et al. (2017),CT_Image,-0.18955294575260026,17,0.1718625260120783,17

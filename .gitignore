@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.lake/
+*.olean
+*.xlsx
+*.ndjson
+.Rhistory

@@ -1,0 +1,9 @@
+unit,predictor,level,rho,p_asymptotic
+dB,mean_site,ears,-0.67017956406,0.01709039317
+dB,mean_site,people,-0.65,0.058073058017
+dB,number_above_11,ears,-0.74666689632,0.005272009015
+dB,number_above_11,people,-0.62413683085,0.072413009777
+pct,mean_site,ears,0.37785647106,0.22589483939
+pct,mean_site,people,0.48333333333,0.18746985522
+pct,number_above_11,ears,0.38498748811,0.21653786096
+pct,number_above_11,people,0.36764224283,0.33035598175

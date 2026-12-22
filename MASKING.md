@@ -1,0 +1,31 @@
+# Forward masking in Figures 2 and 3
+
+The printed curves are consistent with division by the on-site value at the resolution examined. The mean absolute discrepancy at 117 off-site positions was **0.0085 normalized units**. The largest was **0.0369**, for S2L E1 one step apical. Every curve admitted a common on-site denominator within an illustrative six-pixel allowance.
+
+The plots support a sensitivity analysis in electrode steps. **They cannot directly reproduce the published slopes per millimetre.** The paper (pp. 5–7) specifies actual separations and warns that electrode spacing varies. The horizontal axes in Figures 2–3 are counts of electrodes. A separate reading of Figure 4 can address the plotted per-mm estimates.
+
+## Reproduce the readings
+
+Run `python analysis/masking.py` from the repository root with NumPy, Pillow and SciPy. The script verifies the embedded JPEGs against their SHA-256 digests, calibrates axes, refines manual marker locations and writes six CSVs in `results/`. These are approximate figure readings. Extra digits allow numerical checking.
+
+1. The inputs [Fig. 2](data/fig2.jpg) and [Fig. 3](data/fig3.jpg) are the JPEG streams extracted from pp. 8–9 of the [article](https://doi.org/10.1371/journal.pone.0165476) with Poppler `pdfimages -j` (images 010 and 012, 3475 × 2958 and 3525 × 2958). Credit to Ning Zhou, 2016, PLOS ONE, CC BY. Coordinates are zero-based from the upper left.
+2. [Axis labels](data/masking_axes.csv) record the left and upper frame locations and each panel's major tick values. Figure 3 shifts horizontally by 50 pixels. The program identifies dark runs 8–9 pixels inside each left frame, omits the top border including any merged tick and fits units linearly against the remaining tick centers. The bottom tick is −4 dB or −1 normalized. The largest calibration residual was 0.4 pixel. [Calibration output](results/masking_calibration.csv) gives all used ticks, slopes and intercepts.
+3. [Manual seeds](data/masking_seeds.csv) give vertical coordinates read on half-size images separately for each marker series. Columns m3 through p3 go from three basal steps (negative) to three apical steps (positive). Empty entries lie beyond electrodes 1–22. Marker shape and connecting lines were used to track each series through overlaps. The full-resolution horizontal centers are 53, 153, 253, 359, 459, 559 and 659 pixels from the left frame, based on the marker columns. Horizontal pixel distances are used only to locate symbols.
+4. The program doubles the seed ordinate, then uses a 31-pixel-wide strip and counts rows with at least 18 pixels darker than 127 on an 8-bit grayscale. A continuous span containing the seed is centered if its height is within three pixels of 33 (circle or square) or 27 (triangle) and its midpoint is within three pixels of the seed. Other positions retain manual readings (19 raw, 16 normalized). A separate nearby flag marks centers within 40 pixels of another series in that column (20 raw and 32 normalized readings). Coincident markers, including on-site readings in Figure 3, cannot be independently resolved. The series labels and visible segments determine their assignment.
+5. [Point readings](results/masking_points.csv) match **141 positions per figure** across 24 probes and 11 ears. The residual is Figure 3 minus the Figure 2 reading divided by the same probe's zero-separation reading. The on-site Figure 3 marker is read from the image for this check. Negative values, off-center peaks and ratios above 1 are retained. [Discrepancies](results/masking_summary.csv) give pointwise results. The off-site median absolute error was 0.00744 and root mean squared error 0.01087.
+6. [Shared denominator check](results/masking_joint.csv) allows each plotted y position to move by ±3, ±6 or ±10 full-size pixels. For raw value X, normalized Y, positive on-site denominator D and converted tolerances a and b, each interval [X−a, X+a] must intersect D × [Y−b, Y+b]. The program intersects the resulting D bounds over all off-site points and the raw on-site interval. It also checks whether the normalized on-site interval contains 1. All 24 sets of off-site values passed at ±3 pixels. Two on-site readings at the same S2L marker were about 0.9867 and missed 1 at that tolerance. All 24 full curves passed at ±6 and ±10 pixels. These are illustrative reading tolerances, not confidence bounds on measured thresholds.
+
+## Slope sensitivity in electrode steps
+
+Separate ordinary least-squares lines include an intercept and the on-site point fixed to its definitional value 1 in the input. Distance is absolute step count on each side. No monotonicity or sign constraint is imposed. [Slope estimates](results/masking_slopes.csv) include both sources, the count of off-site points, and the mean of available side slopes. E1 and E22 have only one side. S9L E21 has just one apical off-site point, so its apical fit is a two-point difference. S7R E3 has two basal off-site points. Requiring two or three off-site points tests sensitivity to those boundaries.
+
+The [test results](results/masking_tests.csv) give two-sided, unadjusted checks of basal minus apical mean slope. The table uses Figure 3, retaining all available sides. Paired analyses require both sides at a site. Ear and person analyses first average the matched sites within the stated unit, weighting each retained site equally in that unit. The person ID is the ear label without its final letter.
+
+|Comparison|N|Difference per step|95% t interval|t (df)|p|
+|---|---:|---:|---|---|---:|
+|Welch across sides|21, 19|0.0180|−0.0819 to 0.1178|0.367 (30.96)|0.716|
+|Paired by site|16|0.0316|−0.0044 to 0.0675|1.872 (15)|0.081|
+|Paired by ear|11|0.0342|−0.0061 to 0.0746|1.893 (10)|0.088|
+|Paired by person|9|0.0365|−0.0097 to 0.0826|1.822 (8)|0.106|
+
+Using Figure 2 ratios gives Welch p = 0.727 and site-paired p = 0.089. For Figure 3, requiring two then three off-site points per side changes the site-paired p to 0.161 and 0.325 (15 and 14 pairs). Welch compares overlapping groups with different site composition, ignoring pairing. Site pairs can also share an ear or person. These checks describe sensitivity to units and coverage. Their intervals omit digitization uncertainty. A nonsignificant difference does not establish directional equivalence or validate averaging both slopes.

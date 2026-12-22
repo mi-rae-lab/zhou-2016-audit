@@ -1,0 +1,204 @@
+[
+  {
+    "binaries": {
+      "con-leche": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+      "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+      "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+      "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+      "leanchecker-paranoid": "cbe6b406cfd5749fd901d8cda759efb688af63b07cedb425d72e6bfef71fe559",
+      "leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+      "nanoda_bin": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+    },
+    "bytes": 290241251,
+    "checkers": [
+      {
+        "command": "leanchecker --from-export proof.ndjson",
+        "exit": 0,
+        "log": "Lean default kernel accepts the solution"
+      },
+      {
+        "command": "leanchecker-paranoid --from-export proof.ndjson",
+        "exit": 0,
+        "log": "Lean default kernel accepts the solution"
+      },
+      {
+        "command": "lean4lean --import proof.ndjson",
+        "exit": 0,
+        "log": "checked 43546 declarations"
+      },
+      {
+        "command": "con-ron --jobs=2 proof.ndjson",
+        "exit": 0,
+        "log": "con-ron: accepted 43549 declarations (--verified)"
+      },
+      {
+        "command": "con-leche --jobs=2 proof.ndjson",
+        "exit": 0,
+        "log": "con-leche: accepted 43549 declarations (--verified)\ncon-leche: stats: phases: parse 1.1s (index 0.0s), check 12.1s\ncon-leche: stats: check pool: 12.170s wall, 2 workers, 43549 records, busy 24.302s (99.8%); tail 0.009s after the last start, 2 busy then, 0.007s worker-time in it (38.3%)\ncon-leche: stats: peak RSS 0.35 GiB"
+      },
+      {
+        "command": "nanoda_bin options.json",
+        "exit": 0,
+        "log": ""
+      }
+    ],
+    "compile": [
+      {
+        "command": "lean -DwarningAsError=true -o Design.olean Design.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Five.olean Five.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Laws.olean Laws.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o FiveBounds.olean FiveBounds.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Audit.olean Audit.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "leanchecker --verbose Audit",
+        "exit": 0,
+        "log": "replaying Audit"
+      },
+      {
+        "command": "lean -DwarningAsError=true FalseBound.lean",
+        "exit": 1,
+        "log": "FalseBound.lean:63:25: error: unsolved goals\nx : ℝ\na : 6.215 ≤ x\nb : x ≤ 6.225\nl : tenTail 6.225 ≤ tenTail x\nu : tenTail x ≤ tenTail 6.215\n⊢ False"
+      },
+      {
+        "command": "leanexport Audit -- Zhou.HR1_sign Zhou.HR2_cut Zhou.HR2_sign Zhou.LR2_cut Zhou.adjacent_conflict Zhou.area_derivative Zhou.area_integral Zhou.area_mono Zhou.atanLower7_bound Zhou.atanUpper5_bound Zhou.atanUpper5_deriv Zhou.coord_mem Zhou.direct_mean Zhou.direct_unidentified Zhou.direct_variance Zhou.exact_floor Zhou.fiveAtan_shift Zhou.fiveDensity_mass Zhou.fiveDensity_pos Zhou.fivePrimitive_derivative Zhou.fivePrimitive_integral Zhou.fivePrimitive_limit Zhou.fivePrimitive_strictMono Zhou.fivePrimitive_zero Zhou.fiveStatDensity_mass Zhou.fiveStat_derivative Zhou.fiveTail_bounds Zhou.fiveTail_complement Zhou.fiveTail_enclose Zhou.fiveTail_event Zhou.fiveTail_integral Zhou.fiveTail_limit Zhou.fiveTail_statIntegral Zhou.fiveTail_strictAntiOn Zhou.fiveTail_zero Zhou.five_0733_classification Zhou.five_0733_enclosure Zhou.five_0943_classification Zhou.five_0943_enclosure Zhou.five_1076_classification Zhou.five_1076_enclosure Zhou.five_918_classification Zhou.five_918_enclosure Zhou.greedy_example Zhou.kernel_mass Zhou.mediation_ambiguity Zhou.nested_identity Zhou.nested_incompatible Zhou.normalization_invariance Zhou.omnibus_ratio Zhou.paired_F Zhou.paired_sum Zhou.partial_identity Zhou.positive_scale_order Zhou.quiet_box Zhou.quiet_display Zhou.quiet_round Zhou.quiet_six Zhou.rule_out_print Zhou.same_totals Zhou.sign_witnesses Zhou.srt_display Zhou.srt_round Zhou.tail_anti Zhou.ten_anti Zhou.ten_derivative Zhou.ten_integral Zhou.ten_mass",
+        "exit": 0,
+        "log": ""
+      }
+    ],
+    "export_sha256": "63c4aae7c069d35840dbecb19e22f1e858d1fabc71ad8c3c483ea2808a705f33",
+    "imports": 4656,
+    "imports_sha256": "6828eb437761592b368a48c449b980d2157ed42e84b87d0e0ef956d02285015e",
+    "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+    "mathlib_lock": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "sources": {
+      "Audit.lean": "8a5424ec1e6778d39cc4de82372addf0e2cd3103a95f0f0c30e375d089635389",
+      "Design.lean": "de2db5e8d82990bfb60cb12c11ec08bb9e326de3aad19db2f309bbb75173b353",
+      "Five.lean": "4ce0bb3a2a6bd9137e9b355ef6ddd79c39d5aadfbe2f19676cd3e2c4b7cbd9a7",
+      "FiveBounds.lean": "e9b0daab91f69b209462c7269dcce246e715864193117e02f00d70481cbd6d68",
+      "Inventory.lean": "598eb03c387e10e27660e804bec95dce4f8523cd1cacd86915e13e7d588dd2a1",
+      "Laws.lean": "7e38f46b24bd1094ff5c001b111cbe34826d1931303627d370ec1b4571624dae"
+    },
+    "theorems": 68
+  },
+  {
+    "binaries": {
+      "con-leche": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+      "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+      "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+      "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+      "leanchecker-paranoid": "cbe6b406cfd5749fd901d8cda759efb688af63b07cedb425d72e6bfef71fe559",
+      "leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+      "nanoda_bin": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+    },
+    "bytes": 290241251,
+    "checkers": [
+      {
+        "command": "leanchecker --from-export proof.ndjson",
+        "exit": 0,
+        "log": "Lean default kernel accepts the solution"
+      },
+      {
+        "command": "leanchecker-paranoid --from-export proof.ndjson",
+        "exit": 0,
+        "log": "Lean default kernel accepts the solution"
+      },
+      {
+        "command": "lean4lean --import proof.ndjson",
+        "exit": 0,
+        "log": "checked 43546 declarations"
+      },
+      {
+        "command": "con-ron --jobs=2 proof.ndjson",
+        "exit": 0,
+        "log": "con-ron: accepted 43549 declarations (--verified)"
+      },
+      {
+        "command": "con-leche --jobs=2 proof.ndjson",
+        "exit": 0,
+        "log": "con-leche: accepted 43549 declarations (--verified)\ncon-leche: stats: phases: parse 1.1s (index 0.0s), check 11.3s\ncon-leche: stats: check pool: 11.312s wall, 2 workers, 43549 records, busy 22.591s (99.8%); tail 0.007s after the last start, 2 busy then, 0.005s worker-time in it (34.1%)\ncon-leche: stats: peak RSS 0.36 GiB"
+      },
+      {
+        "command": "nanoda_bin options.json",
+        "exit": 0,
+        "log": ""
+      }
+    ],
+    "compile": [
+      {
+        "command": "lean -DwarningAsError=true -o Design.olean Design.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Five.olean Five.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Laws.olean Laws.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o FiveBounds.olean FiveBounds.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "lean -DwarningAsError=true -o Audit.olean Audit.lean",
+        "exit": 0,
+        "log": ""
+      },
+      {
+        "command": "leanchecker --verbose Audit",
+        "exit": 0,
+        "log": "replaying Audit"
+      },
+      {
+        "command": "lean -DwarningAsError=true FalseBound.lean",
+        "exit": 1,
+        "log": "FalseBound.lean:63:25: error: unsolved goals\nx : ℝ\na : 6.215 ≤ x\nb : x ≤ 6.225\nl : tenTail 6.225 ≤ tenTail x\nu : tenTail x ≤ tenTail 6.215\n⊢ False"
+      },
+      {
+        "command": "leanexport Audit -- Zhou.HR1_sign Zhou.HR2_cut Zhou.HR2_sign Zhou.LR2_cut Zhou.adjacent_conflict Zhou.area_derivative Zhou.area_integral Zhou.area_mono Zhou.atanLower7_bound Zhou.atanUpper5_bound Zhou.atanUpper5_deriv Zhou.coord_mem Zhou.direct_mean Zhou.direct_unidentified Zhou.direct_variance Zhou.exact_floor Zhou.fiveAtan_shift Zhou.fiveDensity_mass Zhou.fiveDensity_pos Zhou.fivePrimitive_derivative Zhou.fivePrimitive_integral Zhou.fivePrimitive_limit Zhou.fivePrimitive_strictMono Zhou.fivePrimitive_zero Zhou.fiveStatDensity_mass Zhou.fiveStat_derivative Zhou.fiveTail_bounds Zhou.fiveTail_complement Zhou.fiveTail_enclose Zhou.fiveTail_event Zhou.fiveTail_integral Zhou.fiveTail_limit Zhou.fiveTail_statIntegral Zhou.fiveTail_strictAntiOn Zhou.fiveTail_zero Zhou.five_0733_classification Zhou.five_0733_enclosure Zhou.five_0943_classification Zhou.five_0943_enclosure Zhou.five_1076_classification Zhou.five_1076_enclosure Zhou.five_918_classification Zhou.five_918_enclosure Zhou.greedy_example Zhou.kernel_mass Zhou.mediation_ambiguity Zhou.nested_identity Zhou.nested_incompatible Zhou.normalization_invariance Zhou.omnibus_ratio Zhou.paired_F Zhou.paired_sum Zhou.partial_identity Zhou.positive_scale_order Zhou.quiet_box Zhou.quiet_display Zhou.quiet_round Zhou.quiet_six Zhou.rule_out_print Zhou.same_totals Zhou.sign_witnesses Zhou.srt_display Zhou.srt_round Zhou.tail_anti Zhou.ten_anti Zhou.ten_derivative Zhou.ten_integral Zhou.ten_mass",
+        "exit": 0,
+        "log": ""
+      }
+    ],
+    "export_sha256": "63c4aae7c069d35840dbecb19e22f1e858d1fabc71ad8c3c483ea2808a705f33",
+    "imports": 4656,
+    "imports_sha256": "6828eb437761592b368a48c449b980d2157ed42e84b87d0e0ef956d02285015e",
+    "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+    "mathlib_lock": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "sources": {
+      "Audit.lean": "8a5424ec1e6778d39cc4de82372addf0e2cd3103a95f0f0c30e375d089635389",
+      "Design.lean": "de2db5e8d82990bfb60cb12c11ec08bb9e326de3aad19db2f309bbb75173b353",
+      "Five.lean": "4ce0bb3a2a6bd9137e9b355ef6ddd79c39d5aadfbe2f19676cd3e2c4b7cbd9a7",
+      "FiveBounds.lean": "e9b0daab91f69b209462c7269dcce246e715864193117e02f00d70481cbd6d68",
+      "Inventory.lean": "598eb03c387e10e27660e804bec95dce4f8523cd1cacd86915e13e7d588dd2a1",
+      "Laws.lean": "7e38f46b24bd1094ff5c001b111cbe34826d1931303627d370ec1b4571624dae"
+    },
+    "theorems": 68
+  }
+]
